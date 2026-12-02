@@ -1,0 +1,10 @@
+[
+ {"id":"001","theater":"india-pakistan","forecast":"Pakistan conducts a ballistic missile test announced by ISPR","p":65,"opened":"2026-12-02","resolves":"2027-02-28","status":"open"},
+ {"id":"002","theater":"india-pakistan","forecast":"India and Pakistan DGMOs hold a publicly confirmed meeting or special hotline call","p":55,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
+ {"id":"003","theater":"india-china","forecast":"India and China announce a new patrolling or disengagement arrangement at any LAC friction point","p":25,"opened":"2026-12-02","resolves":"2027-06-30","status":"open"},
+ {"id":"004","theater":"india-china","forecast":"India conducts an Agni-series missile test","p":55,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
+ {"id":"005","theater":"gulf-iran","forecast":"Brent crude closes above $100 a barrel on any trading day","p":15,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
+ {"id":"006","theater":"bangladesh","forecast":"India and Bangladesh hold foreign-secretary-level talks","p":70,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
+ {"id":"007","theater":"myanmar","forecast":"An armed group takes control of a town on the India–Myanmar border","p":45,"opened":"2026-12-02","resolves":"2027-06-30","status":"open"},
+ {"id":"008","theater":"indian-ocean","forecast":"A Chinese research or survey vessel docks in Sri Lanka or the Maldives","p":40,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"}
+]
