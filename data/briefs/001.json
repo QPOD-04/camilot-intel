@@ -1,8 +1,47 @@
-{"id":"001","date":"2026-12-03","title":"Baseline week","confidence":"Moderate",
- "bottomLine":"The Ledger opens with eight forecasts across six theaters. The India–Pakistan front carries the most near-term risk before the end of March.",
- "sections":[
-  {"h":"What changed","p":["No forecast has resolved yet. This brief sets the baseline later weeks are measured against."]},
-  {"h":"Why it matters","p":["Missile tests and border talks are the region's most frequent signals, so early forecasts cluster there. Fewer maritime and Myanmar forecasts reflect thinner sourcing, not lower risk."]},
-  {"h":"Watch next week","list":["NOTAM closures over the Arabian Sea and Bay of Bengal, which often precede missile tests","Chinese research vessel port calls in Sri Lanka and the Maldives","ISPR and Indian Army statements after any LoC incident"]}
+{
+ "id": "001",
+ "date": "2026-12-03",
+ "title": "Hormuz, Hasina and a brittle border",
+ "confidence": "Moderate",
+ "bottomLine": "The Strait of Hormuz is India's biggest risk this month: tanker attacks continue and oil is swinging around $100. Bangladesh is the theater to watch before New Year, as Sheikh Hasina's promised return tests both Dhaka and Delhi. India–Pakistan is calm but brittle after September's naval collision and October's border killings.",
+ "sections": [
+  {
+   "h": "What changed",
+   "list": [
+    "Gulf: Iran's Revolutionary Guard claims several tankers hit mines in the Strait of Hormuz this week. A US official disputes some of those claims. Brent rose about 4% to around $94 on 1 December.",
+    "Bangladesh: Hasina now says she will return after 16 December and before 31 December. Dhaka has refused her a passport and says she can only come back through extradition.",
+    "Bangladesh: the sixth India–Bangladesh Joint Boundary Conference opened in New Delhi on 2 December and runs to 4 December.",
+    "India–China: a second round of Corps Commander talks on the Arunachal sector concluded in late November.",
+    "India: notices for experimental flight trials covered 1–3 December off Odisha and Visakhapatnam. No weapon has been confirmed."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "p": [
+    "India buys much of its oil and gas through Hormuz. If Iran carries out its threat against Gulf states' oil terminals, the shock moves from shipping to supply, and India's fuel bill with it.",
+    "If Hasina tries to cross into Bangladesh, Delhi has to choose between stopping a long-time ally and letting a crisis start on its border. Either choice strains relations with Dhaka.",
+    "In Myanmar, the junta's momentum in Chin State means more refugees for Mizoram, and the fall of Rihkhawdar would put the main Mizoram crossing back under junta control."
+   ]
+  },
+  {
+   "h": "Watch next week",
+   "list": [
+    "Whether Iranian attacks move from tankers to Gulf states' oil facilities",
+    "Awami League mobilisation and Border Guard Bangladesh deployments along the Indian border",
+    "Any DRDO announcement following the early-December flight-trial notices",
+    "Junta movement toward Rihkhawdar"
+   ]
+  }
  ],
- "forecasts":["001","002","008"]}
+ "forecasts": [
+  "001",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006",
+  "007",
+  "008",
+  "009"
+ ]
+}

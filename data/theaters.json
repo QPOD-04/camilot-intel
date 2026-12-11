@@ -1,26 +1,114 @@
 [
- {"id":"india-pakistan","name":"India–Pakistan","sub":"LoC, International Border, Sir Creek","status":"elevated","map":"pak",
-  "watching":["Ceasefire violations along the LoC","Missile tests and NOTAM closures","Indus Waters Treaty moves","Air and naval exercises near the border"],
-  "signals":["ISPR and Indian Army statements","Dawn, The Hindu, Indian Express","NOTAM archives, ADS-B Exchange"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."},
- {"id":"india-china","name":"India–China","sub":"LAC: Ladakh to Arunachal","status":"watch","map":"chn",
-  "watching":["Patrolling and buffer-zone arrangements","Roads, villages and airfields near the LAC","Corps commander and Special Representatives talks"],
-  "signals":["MEA and Chinese MFA readouts","Sentinel-2 imagery","Ladakh and Arunachal local press"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."},
- {"id":"gulf-iran","name":"Gulf and Iran","sub":"Hormuz, energy, diaspora","status":"elevated","map":"gulf",
-  "watching":["Shipping incidents near Hormuz","Brent crude spikes","Indian evacuation advisories"],
-  "signals":["UKMTO maritime alerts","AIS ship tracking","Reuters energy desk"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."},
- {"id":"bangladesh","name":"Bangladesh","sub":"Border, politics, water","status":"watch","map":"bgd",
-  "watching":["Border incidents and BSF–BGB talks","Teesta and Ganges water talks","Political violence and protests"],
-  "signals":["Prothom Alo, The Daily Star","BSF and BGB statements","Bengali-language local media"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."},
- {"id":"myanmar","name":"Myanmar","sub":"Civil war, Northeast border","status":"active","map":"mmr",
-  "watching":["Towns changing hands near the Indian border","Refugee flows into Mizoram and Manipur","China-brokered ceasefires"],
-  "signals":["The Irrawaddy, Myanmar Now","Mizoram and Manipur press","Armed groups' Telegram channels"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."},
- {"id":"indian-ocean","name":"Indian Ocean","sub":"Sri Lanka, Maldives, sea lanes","status":"watch","map":"ocn",
-  "watching":["Chinese research vessel port calls","Naval deployments and exercises","Port and debt deals"],
-  "signals":["AIS ship tracking","Indian Navy and Sri Lanka Navy releases","Daily Mirror (LK), Sun Online (MV)"],
-  "assessment":"Sample assessment. Replace with your own judgement of where this theater stands and what would change it."}
+ {
+  "id": "india-pakistan",
+  "name": "India–Pakistan",
+  "sub": "LoC, International Border, Sir Creek",
+  "status": "elevated",
+  "map": "pak",
+  "watching": [
+   "Ceasefire violations along the LoC",
+   "Missile tests and NOTAM closures",
+   "Indus Waters Treaty moves",
+   "Air and naval exercises near the border"
+  ],
+  "signals": [
+   "ISPR and Indian Army statements",
+   "Dawn, The Hindu, Indian Express",
+   "NOTAM archives, ADS-B Exchange"
+  ],
+  "assessment": "Calm but brittle. September's naval collision in the Arabian Sea and October's deadly border incident show both sides still testing each other, though each crisis has been handled through diplomatic protests rather than force."
+ },
+ {
+  "id": "india-china",
+  "name": "India–China",
+  "sub": "LAC: Ladakh to Arunachal",
+  "status": "watch",
+  "map": "chn",
+  "watching": [
+   "Patrolling and buffer-zone arrangements",
+   "Roads, villages and airfields near the LAC",
+   "Corps commander and Special Representatives talks"
+  ],
+  "signals": [
+   "MEA and Chinese MFA readouts",
+   "Sentinel-2 imagery",
+   "Ladakh and Arunachal local press"
+  ],
+  "assessment": "The thaw is holding. Both armies concluded a second round of Corps Commander talks on the Arunachal sector in late November, and both governments are prioritising border management over new disputes."
+ },
+ {
+  "id": "gulf-iran",
+  "name": "Gulf and Iran",
+  "sub": "Hormuz, energy, diaspora",
+  "status": "active",
+  "map": "gulf",
+  "watching": [
+   "Attacks on tankers in and near Hormuz",
+   "Iranian threats against Gulf states' oil terminals",
+   "US blockade enforcement and escort operations",
+   "Brent crude and Indian fuel supply"
+  ],
+  "signals": [
+   "UKMTO maritime alerts",
+   "AIS ship tracking",
+   "Reuters energy desk"
+  ],
+  "assessment": "Nine months in, the US–Iran war has become a shipping war. Iran claims control of the Strait of Hormuz, the US is blockading Iranian ports, and tanker attacks continue. The Indian Navy is escorting India-bound ships out of the Gulf of Oman."
+ },
+ {
+  "id": "bangladesh",
+  "name": "Bangladesh",
+  "sub": "Border, politics, water",
+  "status": "elevated",
+  "map": "bgd",
+  "watching": [
+   "Sheikh Hasina's return attempt and Awami League mobilisation",
+   "Border Guard Bangladesh deployments along the Indian border",
+   "BSF–BGB border incidents and talks",
+   "Teesta and Ganges water talks"
+  ],
+  "signals": [
+   "Prothom Alo, The Daily Star",
+   "BSF and BGB statements",
+   "Bengali-language local media"
+  ],
+  "assessment": "Strained but still talking: the sixth Joint Boundary Conference opened in New Delhi on 2 December. The flashpoint is Sheikh Hasina's promised return from India before 31 December, which Dhaka says can only end in arrest."
+ },
+ {
+  "id": "myanmar",
+  "name": "Myanmar",
+  "sub": "Civil war, Northeast border",
+  "status": "active",
+  "map": "mmr",
+  "watching": [
+   "Junta advances toward Rihkhawdar and the Mizoram border",
+   "Refugee flows into Mizoram and Manipur",
+   "Airstrikes in Chin State and Sagaing",
+   "China-brokered ceasefires in the north"
+  ],
+  "signals": [
+   "The Irrawaddy, Myanmar Now",
+   "Mizoram and Manipur press",
+   "Armed groups' Telegram channels"
+  ],
+  "assessment": "The junta has retaken Falam, Tonzang and Khampat near the Indian border and is pressing in southern Chin State, pushing refugees into Mizoram. The resistance still holds Rihkhawdar, the main crossing opposite Mizoram."
+ },
+ {
+  "id": "indian-ocean",
+  "name": "Indian Ocean",
+  "sub": "Sri Lanka, Maldives, sea lanes",
+  "status": "watch",
+  "map": "ocn",
+  "watching": [
+   "Chinese research vessel port calls",
+   "Naval deployments and exercises",
+   "Port and debt deals"
+  ],
+  "signals": [
+   "AIS ship tracking",
+   "Indian Navy and Sri Lanka Navy releases",
+   "Daily Mirror (LK), Sun Online (MV)"
+  ],
+  "assessment": "Quiet on the surface. India is deepening security ties through the Colombo Security Conclave, whose national security advisers met in Malé in November. No Chinese research vessel is known to have docked in Sri Lanka since 2023."
+ }
 ]

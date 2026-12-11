@@ -1,10 +1,92 @@
 [
- {"id":"001","theater":"india-pakistan","forecast":"Pakistan conducts a ballistic missile test announced by ISPR","p":65,"opened":"2026-12-02","resolves":"2027-02-28","status":"open"},
- {"id":"002","theater":"india-pakistan","forecast":"India and Pakistan DGMOs hold a publicly confirmed meeting or special hotline call","p":55,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
- {"id":"003","theater":"india-china","forecast":"India and China announce a new patrolling or disengagement arrangement at any LAC friction point","p":25,"opened":"2026-12-02","resolves":"2027-06-30","status":"open"},
- {"id":"004","theater":"india-china","forecast":"India conducts an Agni-series missile test","p":55,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
- {"id":"005","theater":"gulf-iran","forecast":"Brent crude closes above $100 a barrel on any trading day","p":15,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
- {"id":"006","theater":"bangladesh","forecast":"India and Bangladesh hold foreign-secretary-level talks","p":70,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"},
- {"id":"007","theater":"myanmar","forecast":"An armed group takes control of a town on the India–Myanmar border","p":45,"opened":"2026-12-02","resolves":"2027-06-30","status":"open"},
- {"id":"008","theater":"indian-ocean","forecast":"A Chinese research or survey vessel docks in Sri Lanka or the Maldives","p":40,"opened":"2026-12-02","resolves":"2027-03-31","status":"open"}
+ {
+  "id": "001",
+  "theater": "india-pakistan",
+  "forecast": "Pakistan's military (ISPR) announces a ballistic missile test",
+  "p": 65,
+  "opened": "2026-12-03",
+  "resolves": "2027-02-28",
+  "criteria": "Any test ISPR describes as a ballistic missile. Cruise missiles and rockets do not count.",
+  "status": "open"
+ },
+ {
+  "id": "002",
+  "theater": "india-pakistan",
+  "forecast": "India strikes Pakistani territory with a drone, missile or aircraft",
+  "p": 20,
+  "opened": "2026-12-03",
+  "resolves": "2027-06-30",
+  "criteria": "The strike must be acknowledged by either government. Border firing and infiltration incidents do not count.",
+  "status": "open"
+ },
+ {
+  "id": "003",
+  "theater": "india-china",
+  "forecast": "India announces a test of an Agni-series missile",
+  "p": 60,
+  "opened": "2026-12-03",
+  "resolves": "2027-03-31",
+  "criteria": "Test announced by DRDO, the Strategic Forces Command or the Defence Ministry, held on or after 4 December 2026.",
+  "status": "open"
+ },
+ {
+  "id": "004",
+  "theater": "india-china",
+  "forecast": "India and China hold the 26th round of Special Representatives' talks on the boundary",
+  "p": 40,
+  "opened": "2026-12-03",
+  "resolves": "2027-06-30",
+  "criteria": "The talks must take place, not just be announced.",
+  "status": "open"
+ },
+ {
+  "id": "005",
+  "theater": "gulf-iran",
+  "forecast": "Brent crude settles above $100 a barrel on any trading day",
+  "p": 60,
+  "opened": "2026-12-03",
+  "resolves": "2027-03-31",
+  "criteria": "ICE Brent front-month settlement price.",
+  "status": "open"
+ },
+ {
+  "id": "006",
+  "theater": "gulf-iran",
+  "forecast": "An oil or gas facility in Saudi Arabia, the UAE, Qatar, Kuwait or Oman is struck in an attack attributed to Iran or Iran-aligned groups",
+  "p": 40,
+  "opened": "2026-12-03",
+  "resolves": "2027-01-31",
+  "criteria": "Strike between 1 and 31 January 2027, blamed on Iran or its allies by the host government or by at least two of Reuters, AP and AFP. Attacks on ships do not count.",
+  "status": "open"
+ },
+ {
+  "id": "007",
+  "theater": "bangladesh",
+  "forecast": "Sheikh Hasina is physically in Bangladesh on any day",
+  "p": 5,
+  "opened": "2026-12-03",
+  "resolves": "2027-01-31",
+  "criteria": "Confirmed by the Bangladesh government or at least two major news agencies. Custody or arrest on arrival still counts.",
+  "status": "open"
+ },
+ {
+  "id": "008",
+  "theater": "myanmar",
+  "forecast": "Myanmar's military retakes Rihkhawdar, the Chin State border town opposite Mizoram",
+  "p": 40,
+  "opened": "2026-12-03",
+  "resolves": "2027-06-30",
+  "criteria": "The junta or its allies hold the town, confirmed by resistance forces or at least two independent outlets.",
+  "status": "open"
+ },
+ {
+  "id": "009",
+  "theater": "indian-ocean",
+  "forecast": "A Chinese research or survey vessel makes a port call in Sri Lanka",
+  "p": 20,
+  "opened": "2026-12-03",
+  "resolves": "2027-06-30",
+  "criteria": "The vessel docks at any Sri Lankan port, shown by ship-tracking data or official statements.",
+  "status": "open"
+ }
 ]
