@@ -23,3 +23,18 @@ export const send = (res, code, body, cache) => {
   res.setHeader("cache-control", cache || "no-store");
   res.status(code).send(JSON.stringify(body));
 };
+
+// Checks the reader's Supabase sign-in token and returns { id, email } or null.
+export const getUser = async (c, req) => {
+  const m = /^Bearer ([A-Za-z0-9._-]{20,4096})$/.exec(String(req.headers.authorization || ""));
+  if (!m) return null;
+  const r = await fetch(`${c.url}/auth/v1/user`, { headers: { apikey: c.key, authorization: `Bearer ${m[1]}` } });
+  if (!r.ok) return null;
+  const u = await r.json();
+  return u && u.id ? { id: u.id, email: u.email || "" } : null;
+};
+
+export const sameSite = req => {
+  const host = req.headers["x-forwarded-host"] || req.headers.host || "";
+  try { return new URL(req.headers.origin || "").host === host; } catch (e) { return false; }
+};

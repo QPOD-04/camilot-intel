@@ -44,7 +44,7 @@ const lensLines = (obj, pre = "What it means for you") => obj ? LENSES.filter(([
 const srcs = list => list && list.length ? `<p class="src">Sources: ${list.map(x => `<a href="${esc(x.url)}" rel="noopener nofollow" target="_blank">${esc(x.name)}</a>`).join(", ")}</p>` : "";
 const odds = c => c.now !== c.p ? `${+c.now}%<small class="was"> ${c.now > c.p ? "up" : "down"} from ${+c.p}%</small>` : `${+c.now}%`;
 const cd = d => `<span class="cd" data-d="${esc(d)}">by ${fd(d)}</span>`;
-const poll = c => c.status === "open" ? `<div class="poll" data-f="${esc(c.id)}" data-p="${+c.now}"><p class="pq">Do you think this will happen?</p><div class="pv"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div><p class="pr" aria-live="polite">Loading the crowd's view</p></div>` : "";
+const poll = c => c.status === "open" ? `<div class="poll" data-f="${esc(c.id)}" data-p="${+c.now}"><p class="pq">Do you think this will happen?</p><div class="pv"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div><p class="pr" aria-live="polite">Loading what readers think</p></div>` : "";
 
 // track record
 const resolved = C.filter(x => x.status !== "open");
@@ -63,7 +63,7 @@ function page({ url, title, desc, nav, body, script = "", og = {}, ogImage }) {
   const ogImg = `${SITE.url}/assets/og/${ogImage || (url === "/404" ? "home" : slug)}.png`;
   const full = title ? `${title} | Camilot` : "Camilot | Open-source intelligence on South Asia";
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en"${SITE.supabaseUrl ? ` data-sbu="${esc(SITE.supabaseUrl)}" data-sbk="${esc(SITE.supabaseKey)}"` : ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -99,6 +99,7 @@ ${SITE.gtm ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){data
 <header class="mast"><div class="g">
 <a class="word" href="/" aria-label="Camilot home"><img class="lg-d" src="/assets/camilot-logo.png" alt="Camilot" width="127" height="32"><img class="lg-l" src="/assets/camilot-logo-light.png" alt="Camilot" width="127" height="32"></a>
 <nav aria-label="Main">${NAV.map(([h, l]) => `<a href="${h}"${nav === h ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>
+<a class="acct" href="/account"${nav === "/account" ? ' aria-current="page"' : ""}>Sign in</a>
 <button class="tt" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div></header>
 <main>${body}</main>
@@ -177,7 +178,7 @@ for (const s of S) {
   const items = [...s.timeline.map(e => ({ ...e, k: "news" })), ...fcs.flatMap(c => { let prev = c.p; return c.updates.map(u => { const r = { ...u, k: "odds", c, from: prev }; prev = u.p; return r; }); })]
     .sort((a, b) => b.date.localeCompare(a.date) || (a.k === "odds" ? -1 : 1));
   const tl = items.map(e => e.k === "odds"
-    ? `<li class="od-e"><time datetime="${e.date}">${fd(e.date)}</time><div><h3>Odds moved: ${esc(e.c.forecast)}</h3><p class="mv"><b>${+e.from}% to ${+e.p}%</b>, because ${esc(e.why.replace(/^because\s+/i, "").replace(/^./, m => m.toLowerCase()))}</p>${srcs(e.sources)}${draftTag(e)}</div></li>`
+    ? `<li class="od-e"><time datetime="${e.date}">${fd(e.date)}</time><div><h3>Odds moved: ${esc(e.c.forecast)}</h3><p class="mv"><b>${+e.from}% to ${+e.p}%.</b> ${esc(e.why.replace(/^./, m => m.toUpperCase()))}</p>${srcs(e.sources)}${draftTag(e)}</div></li>`
     : `<li><time datetime="${e.date}">${fd(e.date)}</time><div><h3>${esc(e.headline)}${draftTag(e)}</h3><p>${esc(e.text)}</p>${lensLines(e.lenses)}${srcs(e.sources)}</div></li>`).join("");
   const fcBlock = c => {
     let prev = c.p;
@@ -267,7 +268,7 @@ ${bfc.length ? `<section><div class="g"><h2>Forecasts in this brief</h2>${table(
 const IDX = [];
 for (const s of S) {
   const t0 = th(s.theater);
-  IDX.push({ u: `/stories/${s.slug}`, t: s.title, x: s.summary.join(" "), r: t0.id, rn: t0.name, d: s.updated, k: "Story", l: s.lenses || {}, st: s.status });
+  IDX.push({ u: `/stories/${s.slug}`, t: s.title, x: s.summary.join(" "), y: s.chain.map(c => [c.event, c.moves, c.means].join(" ")).join(" "), r: t0.id, rn: t0.name, d: s.updated, k: "Story", l: s.lenses || {}, st: s.status });
   for (const e of s.timeline) IDX.push({ u: `/stories/${s.slug}`, t: e.headline, x: e.text, r: t0.id, rn: t0.name, d: e.date, k: s.title, l: { ...(s.lenses || {}), ...(e.lenses || {}) }, st: s.status });
 }
 for (const c of C) IDX.push({ u: storyOf(c) ? `/stories/${c.story}#f-${c.id}` : `/ledger#f-${c.id}`, t: c.forecast, x: c.criteria, r: c.theater, rn: th(c.theater).name, d: c.opened, k: `Forecast ${c.id} · ${c.now}%`, l: (storyOf(c) || {}).lenses || {}, st: c.status });
@@ -278,6 +279,29 @@ pages["search.html"] = page({
 <label><span>Region</span><select name="region"><option value="">All regions</option>${T.map(x => `<option value="${x.id}">${esc(x.name)}</option>`).join("")}</select></label>
 <label><span>Lens</span><select name="lens"><option value="">Any</option>${LENSES.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label></form>
 <p class="sr-c lbl" aria-live="polite"></p><div class="sr list2 rule"></div></div></section>`
+});
+
+// Account: sign in to vote, personal track record, delete account
+const FCDATA = C.map(c => ({ id: c.id, f: c.forecast, p: c.p, now: c.now, st: c.status, r: c.resolves, s: storyOf(c) ? c.story : null }));
+pages["account.html"] = page({
+  url: "/account", nav: "/account", title: "Your account", desc: "Sign in to vote on Camilot's forecasts and keep a private record of your calls against ours.", ogImage: "home",
+  body: `<section><div class="g acc">
+<div class="acc-out" hidden><h1>Sign in to vote</h1><p class="dek">Reading stays free and open. An account lets you vote on forecasts and keeps your own record of calls next to Camilot's.</p>
+<div class="tabs" role="tablist" aria-label="Ways to sign in"><button class="tab" role="tab" data-m="google" aria-pressed="true">Google</button><button class="tab" role="tab" data-m="user" aria-pressed="false">Username and password</button>${SITE.emailLink ? `<button class="tab" role="tab" data-m="email" aria-pressed="false">Email link</button>` : ""}</div>
+<div class="am" data-m="google"><button type="button" class="btn pri g-in">Continue with Google</button><p class="fine">We receive your email address from Google. Nothing is posted anywhere.</p></div>
+<div class="am" data-m="user" hidden><form class="uf" autocomplete="on"><label><span>Username</span><input name="u" autocomplete="username" required minlength="3" maxlength="24" pattern="[A-Za-z0-9_]{3,24}" title="3 to 24 letters, numbers or underscores"></label><label><span>Password</span><input name="pw" type="password" autocomplete="current-password" required minlength="8" maxlength="72"></label><div class="ub"><button type="submit" class="btn pri" data-a="in">Sign in</button><button type="submit" class="btn" data-a="up">Create account</button></div></form>
+<p class="fine">Usernames need no email. That also means there is no way to reset a forgotten password, so keep it somewhere safe.</p></div>
+${SITE.emailLink ? `<div class="am" data-m="email" hidden><form class="ef"><label><span>Email</span><input name="e" type="email" autocomplete="email" required></label><button type="submit" class="btn pri">Email me a sign-in link</button></form></div>` : ""}
+<p class="amsg" aria-live="polite"></p>
+<h2 style="margin-top:36px">What we keep</h2><ul class="keep"><li>Your sign-in: your email from Google or email link, or your username. Passwords are stored scrambled by our sign-in provider, Supabase.</li><li>A display name, if you choose one.</li><li>Your votes, with a scrambled code of your network address to stop vote-stuffing.</li></ul><p class="fine">You can delete your account and every vote at any time from this page. <a href="/privacy">Privacy Policy</a></p></div>
+<div class="acc-in" hidden><p class="lbl">Your account</p><h1 class="who"></h1><p class="dek s em"></p>
+<form class="nf"><label><span>Display name</span><input name="n" maxlength="40" minlength="2" required></label><button type="submit" class="btn">Save name</button></form>
+<h2 style="margin-top:36px">Your record</h2><p class="dek s">Your calls next to Camilot's. A call counts as yes when you voted yes, and Camilot's when our opening odds were above 50%.</p>
+<div class="rec2"></div><div class="mine list2 rule"></div>
+<div class="ab"><button type="button" class="btn so-out">Sign out</button><button type="button" class="btn danger del">Delete my account</button></div><p class="amsg2" aria-live="polite"></p></div>
+<noscript><p>Signing in needs JavaScript.</p></noscript>
+</div></section>
+<script type="application/json" id="fcdata">${JSON.stringify(FCDATA).replace(/</g, "\\u003c")}</script>`
 });
 
 // Method
