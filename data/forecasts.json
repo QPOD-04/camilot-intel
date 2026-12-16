@@ -7,7 +7,29 @@
   "opened": "2026-12-03",
   "resolves": "2027-02-28",
   "criteria": "Any test ISPR describes as a ballistic missile. Cruise missiles and rockets do not count.",
-  "status": "open"
+  "status": "open",
+  "story": "india-pakistan-armed-standoff",
+  "updates": [
+   {
+    "date": "2026-12-16",
+    "p": 70,
+    "why": "Because Pakistan has tested a new missile roughly every few weeks since October and has now closed airspace for a possible trial, a ballistic test before 28 February looks a bit more likely, though the NOTAM could also cover a cruise missile or rocket that would not count.",
+    "sources": [
+     {
+      "name": "News18",
+      "url": "https://www.news18.com/world/suspected-missile-trials-on-dec-16-17-pakistan-issues-airspace-curbs-near-key-cities-exclusive-details-ws-lrt-10468912.html"
+     },
+     {
+      "name": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms"
+     },
+     {
+      "name": "Dawn",
+      "url": "https://www.dawn.com/news/2045425"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "002",
@@ -17,7 +39,8 @@
   "opened": "2026-12-03",
   "resolves": "2027-06-30",
   "criteria": "The strike must be acknowledged by either government. Border firing and infiltration incidents do not count.",
-  "status": "open"
+  "status": "open",
+  "story": "india-pakistan-armed-standoff"
  },
  {
   "id": "003",
@@ -27,7 +50,8 @@
   "opened": "2026-12-03",
   "resolves": "2027-03-31",
   "criteria": "Test announced by DRDO, the Strategic Forces Command or the Defence Ministry, held on or after 4 December 2026.",
-  "status": "open"
+  "status": "open",
+  "story": "india-china-border-thaw"
  },
  {
   "id": "004",
@@ -37,7 +61,8 @@
   "opened": "2026-12-03",
   "resolves": "2027-06-30",
   "criteria": "The talks must take place, not just be announced.",
-  "status": "open"
+  "status": "open",
+  "story": "india-china-border-thaw"
  },
  {
   "id": "005",
@@ -47,7 +72,33 @@
   "opened": "2026-12-03",
   "resolves": "2027-03-31",
   "criteria": "ICE Brent front-month settlement price.",
-  "status": "open"
+  "status": "open",
+  "story": "hormuz-shipping-war",
+  "updates": [
+   {
+    "date": "2026-12-16",
+    "p": 30,
+    "why": "Because Brent has fallen about $10 since the forecast opened and would now need a 20% jump, which likely needs a major new supply shock rather than the ongoing ship attacks the market is already ignoring.",
+    "sources": [
+     {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40074244"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+     },
+     {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40074689"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "006",
@@ -57,7 +108,33 @@
   "opened": "2026-12-03",
   "resolves": "2027-01-31",
   "criteria": "Strike between 1 and 31 January 2027, blamed on Iran or its allies by the host government or by at least two of Reuters, AP and AFP. Attacks on ships do not count.",
-  "status": "open"
+  "status": "open",
+  "story": "hormuz-shipping-war",
+  "updates": [
+   {
+    "date": "2026-12-16",
+    "p": 65,
+    "why": "Because Iran-aligned Houthis have been hitting Saudi energy sites every few weeks and their war with Saudi Arabia is escalating, so at least one such strike in January is more likely than not; the main risk is that Saudi Arabia often does not confirm damage.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "007",
@@ -67,7 +144,8 @@
   "opened": "2026-12-03",
   "resolves": "2027-01-31",
   "criteria": "Confirmed by the Bangladesh government or at least two major news agencies. Custody or arrest on arrival still counts.",
-  "status": "open"
+  "status": "open",
+  "story": "hasina-return-standoff"
  },
  {
   "id": "008",
@@ -77,7 +155,8 @@
   "opened": "2026-12-03",
   "resolves": "2027-06-30",
   "criteria": "The junta or its allies hold the town, confirmed by resistance forces or at least two independent outlets.",
-  "status": "open"
+  "status": "open",
+  "story": "chin-state-border-offensive"
  },
  {
   "id": "009",
@@ -87,6 +166,7 @@
   "opened": "2026-12-03",
   "resolves": "2027-06-30",
   "criteria": "The vessel docks at any Sri Lankan port, shown by ship-tracking data or official statements.",
-  "status": "open"
+  "status": "open",
+  "story": "colombo-china-india-balance"
  }
 ]
