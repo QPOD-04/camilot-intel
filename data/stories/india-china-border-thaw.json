@@ -3,7 +3,6 @@
  "title": "India-China border thaw",
  "theater": "india-china",
  "status": "cooling",
- "draft": true,
  "summary": [
   "India and China ended a second round of Corps Commander talks on the Arunachal sector in November, and reports say active face-off points fell sharply and both armies issued new rules for troops.",
   "The dispute itself has not moved: villagers near Taksing say Chinese troops still block old grazing grounds, and Beijing has restated its claim to Arunachal as 'Zangnan'.",
@@ -50,8 +49,7 @@
    ],
    "lenses": {
     "business": "Visa and consular services are on the embassy's agenda, a sign that travel facilitation is still being worked on."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-04",
@@ -62,8 +60,7 @@
      "name": "Tibetan Review",
      "url": "https://www.tibetanreview.net/china-incorporates-arunachal-pradesh-in-its-chinas-tibet-narrative/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-04",
@@ -77,8 +74,7 @@
    ],
    "lenses": {
     "everyday": "Border villagers report losing access to yak pastures used for generations."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-01",
@@ -96,8 +92,7 @@
    ],
    "lenses": {
     "shipping": "A surface-to-unlimited block about 150 km off Chandipur was closed to air and sea traffic for three days."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-11-26",
@@ -108,8 +103,7 @@
      "name": "Telegraph India (PTI)",
      "url": "https://www.telegraphindia.com/world/china-says-india-border-remains-stable-both-sides-maintain-communication/cid/2191430"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-23",
@@ -128,8 +122,7 @@
    "lenses": {
     "business": "Indian firms that need trips to Chinese suppliers and trade fairs may see faster visas if the offer is followed through.",
     "travel": "Business visa processing for China could ease after a period of tighter checks."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-11-22",
@@ -148,8 +141,7 @@
      "name": "ANI",
      "url": "https://www.aninews.in/news/world/asia/india-china-held-talks-in-eastern-sector-recently-mea20261125194030/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-17",
@@ -163,8 +155,7 @@
    ],
    "lenses": {
     "markets": "The widening deficit keeps pressure on New Delhi to protect local industry against Chinese imports."
-   },
-   "draft": true
+   }
   }
  ]
 }

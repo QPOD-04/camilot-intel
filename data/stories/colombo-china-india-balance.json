@@ -3,7 +3,6 @@
  "title": "Colombo's China-India balance",
  "theater": "indian-ocean",
  "status": "active",
- "draft": true,
  "summary": [
   "Sri Lanka has walked away from Sinopec's $3.7 billion Hambantota refinery on its original terms, and Sinopec is now pitching a smaller fuel trading hub instead.",
   "On 15 December Colombo held its first maritime cooperation dialogue with China, while its rules for foreign research ships, sent for legal review in April, are still not public and no Chinese research ship has docked since 2023.",
@@ -59,8 +58,7 @@
      "name": "News.lk",
      "url": "https://www.news.lk/current-affairs/sri-lanka-and-china-discuss-strengthening-maritime-cooperation"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-15",
@@ -71,8 +69,7 @@
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/presidents-of-maldives-bangladesh-discuss-revitalising-saarc/article71821394.ece"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-11",
@@ -90,8 +87,7 @@
    ],
    "lenses": {
     "shipping": "Attacks on outbound tankers continue despite Indian naval escorts near the Gulf of Oman."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-06",
@@ -105,8 +101,7 @@
    ],
    "lenses": {
     "markets": "The headline refinery investment is effectively off; a smaller, undefined hub is on the table."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-02",
@@ -117,8 +112,7 @@
      "name": "New Indian Express (ANI)",
      "url": "https://www.newindianexpress.com/india/2026/Dec/02/navy-deploys-20-warships-in-western-arabian-sea-amid-west-asia-conflict-to-protect-indian-vessels"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-29",
@@ -129,8 +123,7 @@
      "name": "Mendhuru",
      "url": "https://mendhuru.tv/en/article/22241"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-25",
@@ -141,8 +134,7 @@
      "name": "The Tribune (ANI)",
      "url": "https://www.tribuneindia.com/news/world/colombo-security-conclave-adopts-2026-2027-cooperation-roadmap-at-8th-nsa-level-meet-in-maldives/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-22",
@@ -157,8 +149,7 @@
      "name": "Sunday Times (LK)",
      "url": "https://www.sundaytimes.lk/261122/business-times/sinopec-retreat-affects-refinery-future-plans-664357.html"
     }
-   ],
-   "draft": true
+   ]
   }
  ]
 }

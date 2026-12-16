@@ -3,7 +3,6 @@
  "title": "Hasina return standoff",
  "theater": "bangladesh",
  "status": "active",
- "draft": true,
  "summary": [
   "Sheikh Hasina, sentenced to death in absentia and refused a passport by Dhaka, says she will return from India some day between 16 and 31 December, without naming a date or route.",
   "Dhaka says she can come back only through extradition and arrest; Border Guard Bangladesh has sandbagged the Benapole crossing and stepped up patrols, and police say more than 11,000 Awami League activists were arrested in November.",
@@ -61,8 +60,7 @@
    "lenses": {
     "travel": "Heavy security and barricades at Benapole; expect delays at the crossing.",
     "business": "Cargo at the Benapole-Petrapole land port may move slower under the security alert."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-12",
@@ -84,8 +82,7 @@
    ],
    "lenses": {
     "everyday": "Farmers in southwest Bangladesh face less certainty on dry-season river water from January to April."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-08",
@@ -100,8 +97,7 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-07",
@@ -120,8 +116,7 @@
      "name": "SCMP",
      "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-04",
@@ -136,8 +131,7 @@
      "name": "BSS",
      "url": "https://www.bssnews.net/news/452489"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-03",
@@ -152,8 +146,7 @@
      "name": "SCMP",
      "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-24",
@@ -164,8 +157,7 @@
      "name": "Reuters",
      "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-19",
@@ -176,8 +168,7 @@
      "name": "Dawn (agencies)",
      "url": "https://www.dawn.com/news/2045579/paramilitary-units-deployed-in-bangladesh-amid-hasina-unrest"
     }
-   ],
-   "draft": true
+   ]
   }
  ]
 }

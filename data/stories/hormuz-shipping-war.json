@@ -3,7 +3,6 @@
  "title": "Hormuz shipping war",
  "theater": "gulf-iran",
  "status": "active",
- "draft": true,
  "summary": [
   "Ships are still being hit in and near the Strait of Hormuz: UKMTO confirmed four attacks on 14 December alone, including a Qatari LNG carrier, while Iran claims many more that the US disputes.",
   "The US blockade has pushed Iran's seaborne oil exports to near zero, and Iran answers with ship attacks, a new transit ban from 1 January and strikes on US-linked bases in Kuwait and Bahrain.",
@@ -60,8 +59,7 @@
    "lenses": {
     "markets": "War risk premium has largely gone; the market is focused on oversupply.",
     "everyday": "Lower crude eases India's import bill for now."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-14",
@@ -79,8 +77,7 @@
    ],
    "lenses": {
     "shipping": "LNG carriers are now being hit, not only crude tankers."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-14",
@@ -94,8 +91,7 @@
    ],
    "lenses": {
     "travel": "Gulf states hosting US forces remain targets."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-13",
@@ -106,8 +102,7 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-11",
@@ -121,8 +116,7 @@
    ],
    "lenses": {
     "business": "Port history now matters for Hormuz access; check charters and fleet routing."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-10",
@@ -133,8 +127,7 @@
      "name": "Reuters",
      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-06",
@@ -145,8 +138,7 @@
      "name": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-05",
@@ -160,8 +152,7 @@
    ],
    "lenses": {
     "shipping": "Fujairah, India's alternative loading hub, is now inside the danger zone."
-   },
-   "draft": true
+   }
   }
  ]
 }

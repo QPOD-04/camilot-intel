@@ -3,7 +3,6 @@
  "title": "India-Pakistan armed standoff",
  "theater": "india-pakistan",
  "status": "active",
- "draft": true,
  "summary": [
   "The Line of Control is quiet, with no cross-border strike or deadly clash reported between 1 November and 16 December 2026 in the sources reviewed.",
   "Words have sharpened: Pakistan blamed India's spy agency for the early December attack on the Reko Diq mine, and India rejected the claim as baseless on 6 December.",
@@ -55,8 +54,7 @@
    ],
    "lenses": {
     "travel": "Flights crossing Pakistan on 16-17 December may be rerouted around the restricted corridors."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-12-08",
@@ -67,8 +65,7 @@
      "name": "Reuters",
      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-12-06",
@@ -91,8 +88,7 @@
    "lenses": {
     "markets": "Barrick suspended operations at Reko Diq, one of the largest undeveloped copper-gold deposits.",
     "business": "Shows the security risk to foreign-run projects in Balochistan."
-   },
-   "draft": true
+   }
   },
   {
    "date": "2026-11-28",
@@ -103,8 +99,7 @@
      "name": "Indian Express",
      "url": "https://indianexpress.com/article/india/pakistani-national-mohammad-jameel-caught-poonch-loc-police-custody-suspected-cross-border-guide-mobile-phone-10987071/"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-20",
@@ -115,8 +110,7 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news-analysis/2026/11/20/pakistan-minister-visits-india-for-first-time-since-2025-war"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-19",
@@ -127,8 +121,7 @@
      "name": "Dawn",
      "url": "https://www.dawn.com/news/2045644"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-18",
@@ -143,8 +136,7 @@
      "name": "Times of India",
      "url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms"
     }
-   ],
-   "draft": true
+   ]
   },
   {
    "date": "2026-11-03",
@@ -155,8 +147,7 @@
      "name": "Times of India",
      "url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms"
     }
-   ],
-   "draft": true
+   ]
   }
  ]
 }
