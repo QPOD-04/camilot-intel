@@ -11,6 +11,12 @@ const K = R("data/corrections.json");
 const MAP = R("data/map.json");
 const PRIV = R("data/privacy.json");
 const TERMS = R("data/terms.json");
+// Drafts (new stories, timeline entries, odds moves, theater rewrites) show on previews only, never on camilot.app.
+const SHOW = process.env.VERCEL_ENV !== "production";
+const vis = x => SHOW || !x.draft;
+const S = fs.readdirSync("data/stories").filter(f => f.endsWith(".json")).map(f => R("data/stories/" + f)).filter(vis).map(s => ({ ...s, timeline: s.timeline.filter(vis) }));
+for (const t of T) { if (SHOW && t.assessmentDraft) { t.assessment = t.assessmentDraft; t.draft = true } if (SHOW && t.statusDraft) t.status = t.statusDraft }
+for (const c of C) { c.updates = (c.updates || []).filter(vis); c.now = c.updates.length ? c.updates[c.updates.length - 1].p : c.p }
 const B = fs.readdirSync("data/briefs").filter(f => f.endsWith(".json")).map(f => R("data/briefs/" + f)).sort((a, b) => b.id.localeCompare(a.id));
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -21,6 +27,25 @@ const th = id => T.find(x => x.id === id);
 const num = id => T.findIndex(x => x.id === id) + 1;
 const SO = { open: "Open", right: "Correct", wrong: "Incorrect" };
 
+// Living stories: one page per situation
+const LENSES = [["markets", "Markets"], ["shipping", "Shipping and trade"], ["business", "Business"], ["travel", "Travel"], ["everyday", "Everyday"]];
+const STL = { active: "Active", cooling: "Cooling", resolved: "Resolved" };
+const fc = id => C.find(c => c.id === id);
+const storyOf = c => S.find(s => s.slug === c.story);
+const sfc = s => (s.forecasts || []).map(fc).filter(Boolean);
+const updatedOf = s => [...s.timeline.map(e => e.date), ...sfc(s).flatMap(c => c.updates.map(u => u.date))].sort().pop() || "2026-12-03";
+for (const s of S) s.updated = updatedOf(s);
+const feed = [...S].sort((a, b) => b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title));
+const live = feed.filter(s => s.status !== "resolved");
+const draftTag = x => x && x.draft ? ` <span class="dft" title="Shown on previews only until approved">Draft</span>` : "";
+const stTag = s => `<span class="sst ${esc(s.status)}">${STL[s.status] || esc(s.status)}</span>`;
+const lensBar = `<div class="lensbar" role="group" aria-label="Read as"><span>Read as</span>${LENSES.map(([k, l]) => `<button type="button" data-lens="${k}" aria-pressed="false">${l}</button>`).join("")}</div>`;
+const lensLines = (obj, pre = "What it means for you") => obj ? LENSES.filter(([k]) => obj[k]).map(([k, l]) => `<p class="ll" data-ll="${k}"><b>${pre === "" ? l : esc(pre)}:</b> ${esc(obj[k])}</p>`).join("") : "";
+const srcs = list => list && list.length ? `<p class="src">Sources: ${list.map(x => `<a href="${esc(x.url)}" rel="noopener nofollow" target="_blank">${esc(x.name)}</a>`).join(", ")}</p>` : "";
+const odds = c => c.now !== c.p ? `${+c.now}%<small class="was"> ${c.now > c.p ? "up" : "down"} from ${+c.p}%</small>` : `${+c.now}%`;
+const cd = d => `<span class="cd" data-d="${esc(d)}">by ${fd(d)}</span>`;
+const poll = c => c.status === "open" ? `<div class="poll" data-f="${esc(c.id)}" data-p="${+c.now}"><p class="pq">Do you think this will happen?</p><div class="pv"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div><p class="pr" aria-live="polite">Loading the crowd's view</p></div>` : "";
+
 // track record
 const resolved = C.filter(x => x.status !== "open");
 const brier = resolved.length ? (resolved.reduce((a, x) => a + (x.p / 100 - (x.status === "right" ? 1 : 0)) ** 2, 0) / resolved.length).toFixed(2) : "–";
@@ -28,14 +53,14 @@ const record = `<div class="rec">${[[C.length, "Forecasts"], [C.length - resolve
 const sampleNote = SITE.sample ? `<p class="note">Statuses, assessments and forecasts on this site are samples for layout and will be replaced before launch.</p>` : "";
 
 const logo = `<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="currentColor"/><path d="M13 0v6M13 20v6M0 13h6M20 13h6" stroke="currentColor" stroke-width="2"/></svg>`;
-const NAV = [["/", "Overview"], ["/ledger", "Ledger"], ["/theaters", "Theaters"], ["/briefs", "Briefs"], ["/method", "Method"]];
+const NAV = [["/", "Today"], ["/stories", "Stories"], ["/ledger", "Ledger"], ["/theaters", "Theaters"], ["/briefs", "Briefs"], ["/method", "Method"], ["/search", "Search"]];
 
 const OG = [];
 const ogSlug = url => url === "/" ? "home" : url.slice(1).replace(/\//g, "-");
-function page({ url, title, desc, nav, body, script = "", og = {} }) {
+function page({ url, title, desc, nav, body, script = "", og = {}, ogImage }) {
   const slug = ogSlug(url);
-  if (url !== "/404") OG.push({ slug, kicker: og.kicker || "Camilot", title: og.title || title || "Open-source intelligence on South Asia and the Indian Ocean", sub: og.sub || desc, status: og.status || "" });
-  const ogImg = `${SITE.url}/assets/og/${url === "/404" ? "home" : slug}.png`;
+  if (url !== "/404" && !ogImage) OG.push({ slug, kicker: og.kicker || "Camilot", title: og.title || title || "Open-source intelligence on South Asia and the Indian Ocean", sub: og.sub || desc, status: og.status || "" });
+  const ogImg = `${SITE.url}/assets/og/${ogImage || (url === "/404" ? "home" : slug)}.png`;
   const full = title ? `${title} | Camilot` : "Camilot | Open-source intelligence on South Asia";
   return `<!DOCTYPE html>
 <html lang="en">
@@ -64,7 +89,8 @@ function page({ url, title, desc, nav, body, script = "", og = {} }) {
 <link rel="stylesheet" href="/assets/site.css">
 ${SITE.posthog ? `<script defer src="/assets/ph.js"></script>
 <script defer src="/assets/ph-init.js"></script>` : ""}
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}try{var l=localStorage.getItem("lens");document.documentElement.dataset.lens=/^(markets|shipping|business|travel|everyday)$/.test(l)?l:"everyday"}catch(e){document.documentElement.dataset.lens="everyday"}</script>
+<script defer src="/assets/app.js"></script>
 ${SITE.googleVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleVerification)}">` : ""}
 ${SITE.gtm ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});try{if(localStorage.getItem("consent")==="granted")gtag("consent","update",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"})}catch(e){}</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f)})(window,document,"script","dataLayer","${esc(SITE.gtm)}");</script>` : ""}
@@ -95,10 +121,10 @@ function map(focus) {
   return `<div class="map"><svg viewBox="0 0 ${MAP.W} ${MAP.H}" role="img" aria-label="Map of South Asia and the Indian Ocean"><path class="land" d="${MAP.land}"/><path class="bord" d="${MAP.borders}"/>${lab}${mk}</svg></div>`;
 }
 
-const rows = list => list.map(x => `<tr id="f-${esc(x.id)}" data-t="${x.theater}"><td class="n" data-l="No.">${esc(x.id)}</td><td class="f" data-l="Forecast">${esc(x.forecast)}${x.criteria ? `<small class="cr">${esc(x.criteria)}</small>` : ""}</td><td class="d" data-l="Theater"><a href="/theaters/${x.theater}">${esc(th(x.theater).name)}</a></td><td data-l="Probability"><div class="pb"><i style="--w:${+x.p}%"></i><span>${+x.p}%</span></div></td><td class="d" data-l="Opened">${fd(x.opened)}</td><td class="d" data-l="Resolves by">${fd(x.resolves)}</td><td data-l="Status"><span class="so ${x.status}">${SO[x.status]}</span></td></tr>`).join("");
+const rows = list => list.map(x => `<tr id="f-${esc(x.id)}" data-t="${x.theater}"><td class="n" data-l="No.">${esc(x.id)}</td><td class="f" data-l="Forecast">${storyOf(x) ? `<a href="/stories/${storyOf(x).slug}#f-${esc(x.id)}">${esc(x.forecast)}</a>` : esc(x.forecast)}${x.criteria ? `<small class="cr">${esc(x.criteria)}</small>` : ""}</td><td class="d" data-l="Theater"><a href="/theaters/${x.theater}">${esc(th(x.theater).name)}</a></td><td data-l="Probability"><div class="pb"><i style="--w:${+x.now}%"></i><span>${+x.now}%</span></div>${x.now !== x.p ? `<small class="was">Opened at ${+x.p}%</small>` : ""}</td><td class="d" data-l="Opened">${fd(x.opened)}</td><td class="d" data-l="Resolves by">${fd(x.resolves)}</td><td data-l="Status"><span class="so ${x.status}">${SO[x.status]}</span></td></tr>`).join("");
 const table = list => `<div class="scroll"><table class="stack"><thead><tr><th>No.</th><th>Forecast</th><th>Theater</th><th>Probability</th><th>Opened</th><th>Resolves by</th><th>Status</th></tr></thead><tbody>${list.length ? rows(list) : `<tr><td colspan="7" class="empty">No forecasts yet.</td></tr>`}</tbody></table></div>`;
 
-const mini = list => `<div class="scroll"><table class="stack"><thead><tr><th>No.</th><th>Forecast</th><th>Probability</th><th>Resolves by</th></tr></thead><tbody>${list.map(x => `<tr><td class="n" data-l="No.">${esc(x.id)}</td><td class="f" data-l="Forecast">${esc(x.forecast)} <a href="/theaters/${x.theater}" style="color:var(--mute);font-weight:400;font-size:13px;white-space:nowrap">${esc(th(x.theater).name)}</a></td><td data-l="Probability"><div class="pb"><i style="--w:${+x.p}%"></i><span>${+x.p}%</span></div></td><td class="d" data-l="Resolves by">${fd(x.resolves)}</td></tr>`).join("")}</tbody></table></div>`;
+const mini = list => `<div class="scroll"><table class="stack"><thead><tr><th>No.</th><th>Forecast</th><th>Probability</th><th>Resolves by</th></tr></thead><tbody>${list.map(x => `<tr><td class="n" data-l="No.">${esc(x.id)}</td><td class="f" data-l="Forecast">${esc(x.forecast)} <a href="/theaters/${x.theater}" style="color:var(--mute);font-weight:400;font-size:13px;white-space:nowrap">${esc(th(x.theater).name)}</a></td><td data-l="Probability"><div class="pb"><i style="--w:${+x.now}%"></i><span>${+x.now}%</span></div></td><td class="d" data-l="Resolves by">${fd(x.resolves)}</td></tr>`).join("")}</tbody></table></div>`;
 const index = T.map((x, i) => {
   const k = C.filter(c => c.theater === x.id && c.status === "open").length;
   return `<a class="row s-${x.status}" href="/theaters/${x.id}"><span class="num">${i + 1}</span><b>${esc(x.name)}</b><span class="st">${SL[x.status]}</span><small>${esc(x.sub)} · ${k} open</small></a>`;
@@ -106,31 +132,87 @@ const index = T.map((x, i) => {
 
 const pages = {};
 
-// Overview
+// Today: feed of stories that moved, resolving-soon strip
 const latest = B[0];
-const soon = [...C].filter(x => x.status === "open").sort((a, b) => a.resolves.localeCompare(b.resolves)).slice(0, 4);
+const soon = [...C].filter(x => x.status === "open").sort((a, b) => a.resolves.localeCompare(b.resolves) || a.id.localeCompare(b.id)).slice(0, 5);
+const fcLine = c => `<li><a href="/stories/${c.story}#f-${esc(c.id)}">${esc(c.forecast)}</a> <span class="od">${odds(c)}</span></li>`;
+const card = s => {
+  const e = s.timeline[0], th0 = th(s.theater);
+  return `<article class="sc s-${th0.status}"><p class="sm">${stTag(s)}<a href="/theaters/${th0.id}">${esc(th0.name)}</a><span>Updated ${fd(s.updated)}</span>${draftTag(s)}</p>
+<h3><a href="/stories/${s.slug}">${esc(s.title)}</a></h3><p class="s1">${esc(s.summary[0])}</p>
+${e ? `<p class="le"><b>${fd(e.date)}:</b> ${esc(e.headline)}</p>` : ""}${lensLines(s.lenses)}
+${sfc(s).length ? `<ul class="fl2">${sfc(s).map(fcLine).join("")}</ul>` : ""}</article>`;
+};
+const soonStrip = `<div class="soon">${soon.map(c => `<a class="sn" href="${storyOf(c) ? `/stories/${c.story}#f-${esc(c.id)}` : `/ledger#f-${esc(c.id)}`}"><span class="cdl">${cd(c.resolves)}</span><b>${esc(c.forecast)}</b><span class="od">Camilot: ${odds(c)}</span></a>`).join("")}</div>`;
 pages["index.html"] = page({
   url: "/", nav: "/", desc: SITE.description, og: { kicker: "Open-source intelligence", title: "South Asia and the Indian Ocean, forecast in public", sub: "Every judgement published as a dated forecast with a probability, then scored." },
-  body: `<section><div class="g">
-<div class="hero"><div><h1>Open-source intelligence on South Asia and the Indian Ocean</h1><p class="dek">Six theaters, watched daily. Every judgement is published as a dated forecast with a probability, then scored when it resolves.</p></div>
+  body: `<section class="top"><div class="g">
+<div class="hero"><div><h1>What moved in South Asia and the Indian Ocean</h1><p class="dek">Each situation has one living page: the latest state, what it sets off, a dated record that is never deleted, and our odds, scored in public.</p></div>
 <div><p class="lbl">Track record</p><div class="rule">${record}</div></div></div>
-<div class="front"><div class="rule">${map()}</div><div class="idx rule"><p class="lbl" style="margin:10px 0 0">Theaters</p>${index}</div></div>
-${sampleNote}
+${lensBar}
+<p class="lbl" style="margin-top:28px">Resolving soon</p>${soonStrip}
+</div></section>
+<section><div class="g"><div class="fh"><h2>Latest</h2><a class="more" href="/stories">All stories</a></div>
+<div class="feed">${live.length ? live.map(card).join("") : `<div class="empty">No stories yet.</div>`}</div>
+${sampleNote}</div></section>
+<section><div class="g">
+<div class="front" style="margin-top:0"><div class="rule">${map()}</div><div class="idx rule"><p class="lbl" style="margin:10px 0 0">Theaters</p>${index}</div></div>
 </div></section>
 <section><div class="g"><div class="split">
 <div><p class="lbl">Latest brief · ${fd(latest.date)}</p><h2><a href="/briefs/${latest.id}" style="color:inherit;text-decoration:none">${esc(latest.title)}</a></h2><p class="bl" style="margin-top:10px">${esc(latest.bottomLine)}</p><a class="more" href="/briefs/${latest.id}">Read Brief ${esc(latest.id)}</a></div>
-<div><p class="lbl">Resolving soonest</p>${mini(soon)}<a class="more" href="/ledger">See the full Ledger</a></div>
+<div><p class="lbl">How it works</p><p>Every story page keeps its full record: new developments go on top, nothing is removed. When news moves one of our forecasts, the change is logged with the date and the reason.</p><p>Pick a lens above to see what each story means for markets, shipping, business, travel or everyday life. Your choice is remembered across the site.</p><a class="more" href="/method">Read the method</a></div>
 </div></div></section>`
 });
+
+// Stories index and one living page per situation
+const storyRow = s => `<a class="srow" href="/stories/${s.slug}"><span class="sm">${stTag(s)}${esc(th(s.theater).name)} · Updated ${fd(s.updated)}${draftTag(s)}</span><b>${esc(s.title)}</b><p>${esc(s.summary[0])}</p></a>`;
+pages["stories.html"] = page({
+  url: "/stories", nav: "/stories", title: "Stories", desc: "Every situation Camilot follows, each on one living page with a dated timeline and odds history.", ogImage: "home",
+  body: `<section><div class="g"><h1>Stories</h1><p class="dek">One living page per situation. Active stories are moving now, cooling ones have gone quiet, and resolved ones stay here for the record.</p>
+${["active", "cooling", "resolved"].map(st => { const l = feed.filter(s => s.status === st); return `<h2 style="margin-top:36px">${STL[st]}</h2><div class="list2 rule">${l.length ? l.map(storyRow).join("") : `<div class="empty">None right now.</div>`}</div>`; }).join("")}
+</div></section>`
+});
+for (const s of S) {
+  const t0 = th(s.theater), fcs = sfc(s);
+  const items = [...s.timeline.map(e => ({ ...e, k: "news" })), ...fcs.flatMap(c => { let prev = c.p; return c.updates.map(u => { const r = { ...u, k: "odds", c, from: prev }; prev = u.p; return r; }); })]
+    .sort((a, b) => b.date.localeCompare(a.date) || (a.k === "odds" ? -1 : 1));
+  const tl = items.map(e => e.k === "odds"
+    ? `<li class="od-e"><time datetime="${e.date}">${fd(e.date)}</time><div><h3>Odds moved: ${esc(e.c.forecast)}</h3><p class="mv"><b>${+e.from}% to ${+e.p}%</b>, because ${esc(e.why.replace(/^because\s+/i, "").replace(/^./, m => m.toLowerCase()))}</p>${srcs(e.sources)}${draftTag(e)}</div></li>`
+    : `<li><time datetime="${e.date}">${fd(e.date)}</time><div><h3>${esc(e.headline)}${draftTag(e)}</h3><p>${esc(e.text)}</p>${lensLines(e.lenses)}${srcs(e.sources)}</div></li>`).join("");
+  const fcBlock = c => {
+    let prev = c.p;
+    const hist = [`<li><time datetime="${c.opened}">${fd(c.opened)}</time> Opened at <b>${+c.p}%</b></li>`, ...c.updates.map(u => { const r = `<li><time datetime="${u.date}">${fd(u.date)}</time> ${+prev}% to <b>${+u.p}%</b>${draftTag(u)}</li>`; prev = u.p; return r; })].reverse().join("");
+    return `<div class="fcard" id="f-${esc(c.id)}"><p class="sm">Forecast ${esc(c.id)} · ${cd(c.resolves)}</p><h3>${esc(c.forecast)}</h3><small class="cr">${esc(c.criteria)}</small>
+<div class="vs"><div><span class="lbl">Camilot</span><span class="big">${+c.now}%</span></div><div class="crowd"><span class="lbl">Readers</span><span class="big" data-crowd="${esc(c.id)}">–</span></div></div>
+${poll(c)}<details class="hist"><summary>Odds history</summary><ul>${hist}</ul></details></div>`;
+  };
+  pages[`stories/${s.slug}.html`] = page({
+    url: `/stories/${s.slug}`, nav: "/stories", title: s.title, desc: s.summary.join(" "), ogImage: `theaters-${s.theater}`,
+    body: `<section><div class="g">
+<p class="crumb"><a href="/stories">Stories</a> / <a href="/theaters/${t0.id}">${esc(t0.name)}</a></p>
+<p class="sm big-sm">${stTag(s)}<span>Updated ${fd(s.updated)}</span>${draftTag(s)}</p>
+<h1>${esc(s.title)}</h1>
+<div class="story">
+<div class="lead">${s.summary.map(l => `<p>${esc(l)}</p>`).join("")}
+${lensBar}<div class="lensbox">${lensLines(s.lenses)}${LENSES.filter(([k]) => !(s.lenses || {})[k]).map(([k, l]) => `<p class="ll none" data-ll="${k}">Nothing in this story changes much for ${l.toLowerCase()} readers right now.</p>`).join("")}</div></div>
+<div><p class="lbl">Chain of effects</p><ol class="chain">${s.chain.map(x => `<li><p><b>What happens:</b> ${esc(x.event)}</p><p><b>What it moves:</b> ${esc(x.moves)}</p><p><b>What it means:</b> ${esc(x.means)}</p></li>`).join("")}</ol></div>
+</div></div></section>
+${fcs.length ? `<section><div class="g"><h2>Forecasts in this story</h2><p class="dek s">Our odds next to what readers think. Vote once per forecast; you can change your answer until it resolves.</p><div class="fcards">${fcs.map(fcBlock).join("")}</div></div></section>` : ""}
+<section><div class="g"><h2>Timeline</h2><p class="dek s">Newest first. Entries are added as the story develops and never removed.</p><ol class="tl">${tl}</ol></div></section>`
+  });
+}
 
 // Ledger
 pages["ledger.html"] = page({
   url: "/ledger", nav: "/ledger", title: "Ledger", desc: "Every Camilot forecast, with its probability, deadline and result. Never edited.", og: { kicker: "The Ledger", title: "Every forecast, dated and scored in public", sub: `${C.length} forecasts · ${C.length - resolved.length} open · Brier score ${brier}` },
   body: `<section><div class="g">
-<div class="hero"><div><h1>The Ledger</h1><p class="dek">Forecasts are logged the day they are made and never edited. Accuracy is the Brier score: 0 is perfect, 0.25 is a coin flip.</p></div><div><p class="lbl">Track record</p><div class="rule">${record}</div></div></div>
+<div class="hero"><div><h1>The Ledger</h1><p class="dek">Forecasts are logged the day they are made. The question and deadline never change, and every move in the odds is dated with its reason. Accuracy is the Brier score on the opening odds: 0 is perfect, 0.25 is a coin flip.</p></div><div><p class="lbl">Track record</p><div class="rule">${record}</div></div></div>
 <div class="tabs" role="group" aria-label="Filter by theater"><button class="tab" data-t="all" aria-pressed="true">All</button>${T.map(x => `<button class="tab" data-t="${x.id}" aria-pressed="false">${esc(x.name)}</button>`).join("")}</div>
 ${table(C)}
 ${sampleNote}
+</div></section>
+<section id="scorecard"><div class="g"><h2>Camilot against the crowd</h2><p class="dek s">Readers vote on every open forecast. When a forecast resolves, we score our odds and the crowd's share of yes votes the same way, with the Brier score.</p>
+${C.filter(x => x.status !== "open" && x.crowd != null).length ? `<div class="scroll"><table><thead><tr><th>No.</th><th>Forecast</th><th>Result</th><th>Camilot</th><th>Crowd</th></tr></thead><tbody>${C.filter(x => x.status !== "open" && x.crowd != null).map(x => { const o = x.status === "right" ? 1 : 0, bc = ((x.p / 100 - o) ** 2).toFixed(2), bp = ((x.crowd / 100 - o) ** 2).toFixed(2); return `<tr><td class="n">${esc(x.id)}</td><td>${esc(x.forecast)}</td><td>${SO[x.status]}</td><td>${+x.p}% (${bc})</td><td>${+x.crowd}% (${bp})</td></tr>`; }).join("")}</tbody></table></div>` : `<div class="empty">No forecast has resolved yet. The first one closes on ${fd([...C].filter(x => x.status === "open").sort((a, b) => a.resolves.localeCompare(b.resolves))[0]?.resolves || "2027-01-31")}.</div>`}
 </div></section>`,
   script: `<script>{const tabs=document.querySelector(".tabs"),rs=[...document.querySelectorAll("tbody tr[data-t]")];const set=t=>{for(const b of tabs.children)b.setAttribute("aria-pressed",b.dataset.t===t);for(const r of rs)r.hidden=!(t==="all"||r.dataset.t===t)};tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){set(b.dataset.t);history.replaceState(null,"",b.dataset.t==="all"?location.pathname:"#"+b.dataset.t)}});const h=location.hash.slice(1);if(h&&[...tabs.children].some(b=>b.dataset.t===h))set(h)}</script>`
 });
@@ -143,7 +225,7 @@ pages["theaters.html"] = page({
 ${sampleNote}</div></section>`
 });
 for (const x of T) {
-  const fc = C.filter(c => c.theater === x.id);
+  const tfc = C.filter(c => c.theater === x.id);
   pages[`theaters/${x.id}.html`] = page({
     url: `/theaters/${x.id}`, nav: "/theaters", title: x.name, desc: `${x.name}: ${SL[x.status]}. ${x.sub}. Camilot theater file.`, og: { kicker: "Theater file", title: x.name, sub: x.sub, status: x.status },
     body: `<section><div class="g">
@@ -152,11 +234,12 @@ for (const x of T) {
 <div class="file s-${x.status}">
 <div class="rule">${map(x.id)}</div>
 <div class="rule" style="padding-top:14px"><div class="status"><span class="num">${num(x.id)}</span><span class="st" style="font-size:15px">${SL[x.status]}</span></div>
-<h4>Current assessment</h4><p class="assess">${esc(x.assessment)}</p>
+<h4>Current assessment${draftTag(x)}</h4><p class="assess">${esc(x.assessment)}</p>
 <h4>What we watch</h4><ul>${x.watching.map(v => `<li>${esc(v)}</li>`).join("")}</ul>
 <h4>Where the first signal shows up</h4><ul>${x.signals.map(v => `<li>${esc(v)}</li>`).join("")}</ul></div>
 </div></div></section>
-<section><div class="g"><h2>Forecasts on ${esc(x.name)}</h2>${table(fc)}<a class="more" href="/ledger#${x.id}">Open in the Ledger</a></div></section>`
+${S.filter(st => st.theater === x.id).length ? `<section><div class="g"><h2>Stories in ${esc(x.name)}</h2><div class="list2 rule">${feed.filter(st => st.theater === x.id).map(storyRow).join("")}</div></div></section>` : ""}
+<section><div class="g"><h2>Forecasts on ${esc(x.name)}</h2>${table(tfc)}<a class="more" href="/ledger#${x.id}">Open in the Ledger</a></div></section>`
   });
 }
 
@@ -168,7 +251,7 @@ pages["briefs.html"] = page({
 ${sampleNote}</div></section>`
 });
 for (const b of B) {
-  const fc = C.filter(c => (b.forecasts || []).includes(c.id));
+  const bfc = C.filter(c => (b.forecasts || []).includes(c.id));
   pages[`briefs/${b.id}.html`] = page({
     url: `/briefs/${b.id}`, nav: "/briefs", title: `Brief ${b.id}: ${b.title}`, desc: b.bottomLine, og: { kicker: `Brief ${b.id} · ${fd(b.date)}`, title: b.title, sub: b.bottomLine },
     body: `<section><div class="g">
@@ -176,9 +259,26 @@ for (const b of B) {
 <div class="art"><div class="meta"><b>Brief ${esc(b.id)}</b>${fd(b.date)}<br>Confidence: ${esc(b.confidence)}</div>
 <div><p class="bl">${esc(b.bottomLine)}</p>${b.sections.map(s => `<h4>${esc(s.h)}</h4>${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${s.list ? `<ul>${s.list.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}`).join("")}</div></div>
 ${sampleNote}</div></section>
-${fc.length ? `<section><div class="g"><h2>Forecasts in this brief</h2>${table(fc)}</div></section>` : ""}`
+${bfc.length ? `<section><div class="g"><h2>Forecasts in this brief</h2>${table(bfc)}</div></section>` : ""}`
   });
 }
+
+// Search: region or topic, combined with a lens
+const IDX = [];
+for (const s of S) {
+  const t0 = th(s.theater);
+  IDX.push({ u: `/stories/${s.slug}`, t: s.title, x: s.summary.join(" "), r: t0.id, rn: t0.name, d: s.updated, k: "Story", l: s.lenses || {}, st: s.status });
+  for (const e of s.timeline) IDX.push({ u: `/stories/${s.slug}`, t: e.headline, x: e.text, r: t0.id, rn: t0.name, d: e.date, k: s.title, l: { ...(s.lenses || {}), ...(e.lenses || {}) }, st: s.status });
+}
+for (const c of C) IDX.push({ u: storyOf(c) ? `/stories/${c.story}#f-${c.id}` : `/ledger#f-${c.id}`, t: c.forecast, x: c.criteria, r: c.theater, rn: th(c.theater).name, d: c.opened, k: `Forecast ${c.id} · ${c.now}%`, l: (storyOf(c) || {}).lenses || {}, st: c.status });
+pages["search.html"] = page({
+  url: "/search", nav: "/search", title: "Search", desc: "Search Camilot's stories, timeline entries and forecasts by region, topic and lens.", ogImage: "home",
+  body: `<section><div class="g"><h1>Search</h1><p class="dek">Find stories, timeline entries and forecasts. Pick a region and a lens to see only what matters to you.</p>
+<form class="sf" role="search" action="/search"><label><span>Words</span><input type="search" name="q" placeholder="Hormuz, Hasina, Agni, refugees" autocomplete="off"></label>
+<label><span>Region</span><select name="region"><option value="">All regions</option>${T.map(x => `<option value="${x.id}">${esc(x.name)}</option>`).join("")}</select></label>
+<label><span>Lens</span><select name="lens"><option value="">Any</option>${LENSES.map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label></form>
+<p class="sr-c lbl" aria-live="polite"></p><div class="sr list2 rule"></div></div></section>`
+});
 
 // Method
 const WEP = [["Almost no chance", 1, 5], ["Very unlikely", 5, 20], ["Unlikely", 20, 45], ["Roughly even", 45, 55], ["Likely", 55, 80], ["Very likely", 80, 95], ["Almost certain", 95, 99]];
@@ -195,7 +295,9 @@ pages["method.html"] = page({
 <tr><td>A Reliable</td><td>1 Confirmed by other sources</td></tr><tr><td>B Usually reliable</td><td>2 Probably true</td></tr><tr><td>C Fairly reliable</td><td>3 Possibly true</td></tr><tr><td>D Not usually reliable</td><td>4 Doubtful</td></tr><tr><td>E Unreliable</td><td>5 Improbable</td></tr><tr><td>F Cannot be judged</td><td>6 Cannot be judged</td></tr></tbody></table></div></div>
 <div><h2>Scoring</h2><p class="dek s">Every resolved forecast gets a Brier score: the squared gap between the probability given and what happened.</p>
 <p>A 70% forecast that comes true scores 0.09. The same forecast proven wrong scores 0.49. Always saying 50% scores 0.25, so anything lower than that beats a coin flip.</p>
-<h2 style="margin-top:28px">Standards</h2><ul><li>Every forecast has a probability, a deadline and a test anyone can check.</li><li>Published forecasts are never edited. Updates are new forecasts.</li><li>Open sources only.</li></ul></div>
+<h2 style="margin-top:28px">When the odds move</h2><p>News can change what we think. When it does, we log the new probability on the forecast with the date and the reason, and show it on the story page. The question, the deadline and the test never change.</p><p>The Brier score uses the probability we published on the day the forecast opened, so a late change can never hide a bad first call.</p>
+<h2 style="margin-top:28px">Reader poll</h2><p>Readers can vote yes or no on every open forecast. The crowd's figure is the share of yes votes and appears once ten people have voted. When a forecast resolves we score the crowd the same way as Camilot, on the Ledger.</p>
+<h2 style="margin-top:28px">Standards</h2><ul><li>Every forecast has a probability, a deadline and a test anyone can check.</li><li>The question, deadline and test of a published forecast are never edited. Probability changes are logged with a date and a reason.</li><li>Story timelines only grow: entries are added, never removed. Mistakes are fixed in the open and listed under Corrections.</li><li>Open sources only, and every timeline entry links to them.</li></ul></div>
 </div></div></section>
 <section id="corrections"><div class="g"><h2>Corrections</h2><p class="dek s">Every error is recorded with what was wrong, what changed and when. Nothing is deleted.</p>
 ${K.length ? `<div class="scroll"><table><thead><tr><th>Date</th><th>Page</th><th>What changed</th></tr></thead><tbody>${K.map(k => `<tr><td class="d">${fd(k.date)}</td><td>${esc(k.page)}</td><td>${esc(k.change)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty">No corrections to date.</div>`}
@@ -220,6 +322,7 @@ for (const [f, html] of Object.entries(pages)) {
   fs.writeFileSync(p, html);
 }
 fs.cpSync("assets", "dist/assets", { recursive: true });
+fs.writeFileSync("dist/search-index.json", JSON.stringify(IDX));
 // sitemap, robots, preview-image list
 const today = new Date().toISOString().slice(0, 10);
 const urls = Object.keys(pages).filter(f => f !== "404.html").map(f => f === "index.html" ? "/" : "/" + f.replace(/\.html$/, ""));

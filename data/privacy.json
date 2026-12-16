@@ -1,6 +1,6 @@
 {
  "title": "Privacy Policy",
- "updated": "2026-12-12",
+ "updated": "2026-12-16",
  "intro": "This policy explains what information camilot.app collects when you visit, why, who it is shared with, and the choices you have. Camilot does not ask you to create an account and does not sell personal data.",
  "sections": [
   {
@@ -18,6 +18,7 @@
     "Usage data: pages viewed, time on page, links clicked, the site that referred you, and approximate location at city or country level. PostHog collects this for every visitor without cookies; Google Analytics only with your consent.",
     "Device data: browser type, operating system, screen size and language.",
     "Online identifiers: cookie IDs and similar identifiers set by Google Analytics and Google Ads, only if you accept cookies. PostHog uses no cookie IDs: it counts visitors with a privacy-preserving hash created on its servers, which changes daily.",
+    "Poll votes: if you vote in a reader poll, we store which forecast you voted on, your answer and the time, plus two scrambled codes. One is made from a random ID kept in your browser, the other from your IP address. Both are scrambled with a secret key so they cannot be turned back into the ID or the address, and we never store your raw IP address. We use these codes only to stop repeat and automated voting. Voting needs no account, name or email.",
     "Server logs: our hosting and network providers record IP addresses and request details to deliver the site and protect it from abuse."
    ]
   },
@@ -26,6 +27,7 @@
    "list": [
     "To understand which pages and forecasts readers find useful, and improve the site (Google Analytics and PostHog).",
     "To check how the site appears and performs in Google Search (Google Search Console). This uses search data Google already holds, not cookies on this site.",
+    "To run the reader polls next to our forecasts, count one vote per reader and block automated vote-stuffing (Supabase).",
     "To measure and improve advertising for Camilot, including showing Camilot ads to people who have visited the site before (Google Ads).",
     "To keep the site secure, reliable and free of abuse (hosting logs)."
    ]
@@ -34,7 +36,7 @@
    "h": "Cookies and your choices",
    "p": [
     "Analytics and advertising cookies are off until you choose. On your first visit a banner asks whether you accept them. If you reject them, Google tags run in a restricted mode that sets no analytics or advertising cookies and sends no personal identifiers for advertising. PostHog runs in cookieless mode for all visitors: it sets no cookies and stores nothing in your browser, so it does not depend on the banner. You can change your cookie choice at any time with the Cookie settings link at the bottom of every page.",
-    "A small setting in your browser's local storage remembers your light or dark mode and your cookie choice. It never leaves your device.",
+    "A few small settings in your browser's local storage remember your light or dark mode, your cookie choice, the reader lens you picked and, if you vote, a random poll ID and your answers. The lens and theme settings never leave your device. The poll ID is sent in scrambled form only when you vote.",
     "Cookies Google may set after you accept include _ga and _ga_* (Analytics, kept up to 2 years) and _gcl_au (Ads conversion measurement, kept up to 90 days)."
    ]
   },
@@ -47,6 +49,7 @@
     "Google LLC: Analytics, Tag Manager, Search Console and Ads. Learn how Google uses information from sites that use its services at policies.google.com/technologies/partner-sites.",
     "PostHog, Inc.: product analytics, hosted in the United States.",
     "Vercel Inc.: website hosting.",
+    "Supabase, Inc.: database for reader poll votes, hosted in Mumbai, India.",
     "Cloudflare, Inc.: domain and network services."
    ],
    "after": [
@@ -62,7 +65,7 @@
   {
    "h": "How long we keep it",
    "p": [
-    "Analytics data is kept for up to 14 months and then deleted automatically. Hosting logs are kept for the short period our providers set, typically a few days to a few weeks."
+    "Analytics data is kept for up to 14 months and then deleted automatically. Hosting logs are kept for the short period our providers set, typically a few days to a few weeks. Poll votes and their scrambled codes are kept while the poll's results are shown on the site. Records used to enforce hourly voting limits are deleted after about two days."
    ]
   },
   {

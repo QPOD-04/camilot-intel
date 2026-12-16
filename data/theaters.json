@@ -16,7 +16,8 @@
    "Dawn, The Hindu, Indian Express",
    "NOTAM archives, ADS-B Exchange"
   ],
-  "assessment": "Calm but brittle. September's naval collision in the Arabian Sea and October's deadly border incident show both sides still testing each other, though each crisis has been handled through diplomatic protests rather than force."
+  "assessment": "Calm but brittle. September's naval collision in the Arabian Sea and October's deadly border incident show both sides still testing each other, though each crisis has been handled through diplomatic protests rather than force.",
+  "assessmentDraft": "Quiet on the ground, sharper in words. Pakistan's public blame of India for the Reko Diq mine attack, India's flat rejection, steady Pakistani missile testing and a NOTAM for 16-17 December add friction, while the only direct contact was a Pakistani minister's multilateral visit to Delhi in November. The risk sits in a single trigger, a major attack in India or a visible water move, rather than in daily LoC activity."
  },
  {
   "id": "india-china",
@@ -34,7 +35,8 @@
    "Sentinel-2 imagery",
    "Ladakh and Arunachal local press"
   ],
-  "assessment": "The thaw is holding. Both armies concluded a second round of Corps Commander talks on the Arunachal sector in late November, and both governments are prioritising border management over new disputes."
+  "assessment": "The thaw is holding. Both armies concluded a second round of Corps Commander talks on the Arunachal sector in late November, and both governments are prioritising border management over new disputes.",
+  "assessmentDraft": "The eastern sector has cooled for winter: the second Corps Commander round reportedly cut active face-off points and set new troop rules, and both capitals describe the border as stable. But one patrolling dispute is unresolved, local reports from Taksing describe lost grazing land, and China is pressing its 'Zangnan' claim in state media, so friction is likely to return when patrols resume in spring. Political ties continue to normalise slowly through visas, flights and scheduled talks, while the trade imbalance grows."
  },
  {
   "id": "gulf-iran",
@@ -53,7 +55,8 @@
    "AIS ship tracking",
    "Reuters energy desk"
   ],
-  "assessment": "Nine months in, the US–Iran war has become a shipping war. Iran claims control of the Strait of Hormuz, the US is blockading Iranian ports, and tanker attacks continue. The Indian Navy is escorting India-bound ships out of the Gulf of Oman."
+  "assessment": "Nine months in, the US–Iran war has become a shipping war. Iran claims control of the Strait of Hormuz, the US is blockading Iranian ports, and tanker attacks continue. The Indian Navy is escorting India-bound ships out of the Gulf of Oman.",
+  "assessmentDraft": "Nine and a half months in, the US-Iran war is a stalemate fought at sea. The US blockade has cut Iran's oil exports to near zero, and Iran keeps hitting ships in and around Hormuz, including at Fujairah, while tightening its transit rules and striking US-linked bases in Kuwait. Oil prices have fallen to four-month lows despite this, so the main near-term risks are a strike on Gulf energy sites, from Iran or the Houthis, and further hits on Indian-crewed ships."
  },
  {
   "id": "bangladesh",
@@ -72,7 +75,8 @@
    "BSF and BGB statements",
    "Bengali-language local media"
   ],
-  "assessment": "Strained but still talking: the sixth Joint Boundary Conference opened in New Delhi on 2 December. The flashpoint is Sheikh Hasina's promised return from India before 31 December, which Dhaka says can only end in arrest."
+  "assessment": "Strained but still talking: the sixth Joint Boundary Conference opened in New Delhi on 2 December. The flashpoint is Sheikh Hasina's promised return from India before 31 December, which Dhaka says can only end in arrest.",
+  "assessmentDraft": "Victory Day passed without Hasina's return, and the standoff now runs to her self-set 31 December deadline, with Dhaka refusing a passport, India keeping its distance and the western border sealed. The bigger near-term risk is unrest and mass arrests at home, while ties with India have worsened over drones and the lapsed Ganges treaty even as technical border talks continue."
  },
  {
   "id": "myanmar",
@@ -91,7 +95,8 @@
    "Mizoram and Manipur press",
    "Armed groups' Telegram channels"
   ],
-  "assessment": "The junta has retaken Falam, Tonzang and Khampat near the Indian border and is pressing in southern Chin State, pushing refugees into Mizoram. The resistance still holds Rihkhawdar, the main crossing opposite Mizoram."
+  "assessment": "The junta has retaken Falam, Tonzang and Khampat near the Indian border and is pressing in southern Chin State, pushing refugees into Mizoram. The resistance still holds Rihkhawdar, the main crossing opposite Mizoram.",
+  "assessmentDraft": "The junta now holds Falam, Tonzang and Thantlang in the north and Kanpetlet in the south, and is rebuilding state services in Falam while pressing Mindat with air strikes. Rihkhawdar opposite Mizoram is still contested ground with no reported assault since September. The regime is also courting Chin groups through Mizoram's chief minister, an opening New Delhi has not approved and Chin leaders dismiss."
  },
  {
   "id": "indian-ocean",
@@ -109,6 +114,7 @@
    "Indian Navy and Sri Lanka Navy releases",
    "Daily Mirror (LK), Sun Online (MV)"
   ],
-  "assessment": "Quiet on the surface. India is deepening security ties through the Colombo Security Conclave, whose national security advisers met in Malé in November. No Chinese research vessel is known to have docked in Sri Lanka since 2023."
+  "assessment": "Quiet on the surface. India is deepening security ties through the Colombo Security Conclave, whose national security advisers met in Malé in November. No Chinese research vessel is known to have docked in Sri Lanka since 2023.",
+  "assessmentDraft": "Quiet on the surface, but Sri Lanka is actively rebalancing: it has stepped back from Sinopec's Hambantota refinery and in the same month opened a formal maritime dialogue with China, while its rules for foreign research ships remain unpublished. India is consolidating the Colombo Security Conclave and has much of its navy committed to escort duty in the western Arabian Sea because of the Gulf war. No Chinese research vessel is known to have docked in Sri Lanka since October 2023."
  }
 ]

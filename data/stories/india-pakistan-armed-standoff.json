@@ -1,0 +1,162 @@
+{
+ "slug": "india-pakistan-armed-standoff",
+ "title": "India-Pakistan armed standoff",
+ "theater": "india-pakistan",
+ "status": "active",
+ "draft": true,
+ "summary": [
+  "The Line of Control is quiet, with no cross-border strike or deadly clash reported between 1 November and 16 December 2026 in the sources reviewed.",
+  "Words have sharpened: Pakistan blamed India's spy agency for the early December attack on the Reko Diq mine, and India rejected the claim as baseless on 6 December.",
+  "Pakistan keeps testing new missiles and has closed air corridors for 16-17 December, while the Indus Waters Treaty stays in abeyance despite a Hague court ruling that it remains in force."
+ ],
+ "chain": [
+  {
+   "event": "Pakistan blames India for the Reko Diq mine attack in Balochistan; India calls the claim baseless.",
+   "moves": "Each new militant attack in Pakistan now comes with a public charge against Delhi, and Pakistan also struck Afghanistan over the same attack.",
+   "means": "Bilateral contact stays limited to multilateral forums, and a large attack on either side can quickly turn into a blame-and-retaliate cycle."
+  },
+  {
+   "event": "Pakistan runs a steady missile test programme: Fatah-II extended range in October, the Fa'az air-to-air missile and Fatah-3 cruise missile in November, and a NOTAM for 16-17 December.",
+   "moves": "India has to watch more launch types, and cruise missile launches fall outside the existing India-Pakistan test notification arrangement.",
+   "means": "More room for misreading a launch in a crisis, and short airspace closures that reroute flights over Pakistan."
+  },
+  {
+   "event": "India keeps the Indus Waters Treaty in abeyance after the Hague court's 31 August ruling that it remains in force.",
+   "moves": "Pakistan takes the issue to the UN and repeats that any cut to its share of water would be treated as an act of war.",
+   "means": "Water becomes a standing trigger for crisis, alongside terror attacks, which India says it will treat as acts of war."
+  },
+  {
+   "event": "Both capitals have drawn red lines: India on Pakistan-linked terror attacks, Pakistan on river flows.",
+   "moves": "The next major attack in India or a visible water move would test those lines directly.",
+   "means": "Day-to-day calm can change fast; the risk sits in single trigger events rather than in steady LoC firing."
+  }
+ ],
+ "lenses": {
+  "markets": "Little direct market effect this month; the Reko Diq attack hit sentiment toward Pakistan's mining sector, and Barrick suspended operations there.",
+  "shipping": "No new naval incident reported since the September collision in the North Arabian Sea, but close contact between the two navies remains a risk.",
+  "business": "Trade and official ties stay frozen; firms with Pakistan exposure should note rising militant attacks on flagship projects such as Reko Diq.",
+  "travel": "Pakistan restricted several air corridors near Islamabad, Lahore, Zhob, Dera Ismail Khan and Rahimyar Khan from 16 to 17 December; expect reroutes.",
+  "everyday": "For most people in India nothing changes now; the Indus waters dispute matters most to farmers in Pakistan's Punjab and Sindh."
+ },
+ "forecasts": [
+  "001",
+  "002"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "headline": "Pakistan closes air corridors, missile test suspected",
+   "text": "Pakistan issued NOTAM A0710/26 restricting routes near Islamabad, Lahore, Zhob, Dera Ismail Khan and Rahimyar Khan from 06:00 UTC on 16 December to 08:30 UTC on 17 December. Indian media cite security sources linking it to missile or rocket trials; ISPR has not said what it covers.",
+   "sources": [
+    {
+     "name": "News18",
+     "url": "https://www.news18.com/world/suspected-missile-trials-on-dec-16-17-pakistan-issues-airspace-curbs-near-key-cities-exclusive-details-ws-lrt-10468912.html"
+    }
+   ],
+   "lenses": {
+    "travel": "Flights crossing Pakistan on 16-17 December may be rerouted around the restricted corridors."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Pakistan strikes Afghanistan after Reko Diq mine attack",
+   "text": "Pakistan said its airstrikes in Afghanistan's Nimroz province killed more than three dozen militants linked to the mine attack; Kabul said three security personnel died. The Baloch Liberation Front had claimed the mine attack.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "India rejects Pakistan's blame for Balochistan mine attack",
+   "text": "Pakistan's foreign and interior ministers linked the attack on the Barrick-run Reko Diq project, which killed eight people including three foreigners, to India and its RAW spy agency without public evidence. India's foreign ministry called the claims baseless and told Islamabad to address its internal failures.",
+   "sources": [
+    {
+     "name": "MEA India",
+     "url": "https://www.mea.gov.in/speeches-statements?dtl/42030/Statement_on_baseless_allegations_by_Pakistan_on_the_attack_in_Balochistan"
+    },
+    {
+     "name": "NDTV Profit",
+     "url": "https://www.ndtvprofit.com/india/india-rejects-pakistans-false-claims-over-deadly-balochistan-mine-attack-12426305"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/c60rkxvdvp54o"
+    }
+   ],
+   "lenses": {
+    "markets": "Barrick suspended operations at Reko Diq, one of the largest undeveloped copper-gold deposits.",
+    "business": "Shows the security risk to foreign-run projects in Balochistan."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "Army catches Pakistani national crossing LoC in Poonch",
+   "text": "Troops caught a man from Pakistan-administered Kashmir near Karmara village in Poonch. He was handed to police on suspicion of being a cross-border guide after a mobile phone was found on him.",
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/pakistani-national-mohammad-jameel-caught-poonch-loc-police-custody-suspected-cross-border-guide-mobile-phone-10987071/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-20",
+   "headline": "Pakistani minister visits Delhi, first since 2025 war",
+   "text": "Climate Change Minister Musadik Malik attended the SCO Civilisational Dialogue Forum in New Delhi, the first visit by a Pakistani federal minister since the May 2025 war. Both sides called it multilateral only, with no bilateral meetings announced.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/11/20/pakistan-minister-visits-india-for-first-time-since-2025-war"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-19",
+   "headline": "Pakistan calls India's Indus move 'outlaw behaviour' at UN",
+   "text": "At a UN Security Council meeting, Pakistan said India's decision to hold the Indus Waters Treaty in abeyance violates international law and threatens water security for over 240 million people. India defended its position in the same exchange.",
+   "sources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2045644"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "Pakistan Army tests Fatah-3 supersonic cruise missile",
+   "text": "ISPR announced a successful launch of the Fatah-3 supersonic cruise missile for the Army Rocket Force Command. ISPR gave no range or speed.",
+   "sources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2045425"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-03",
+   "headline": "Pakistan Air Force tests Fa'az air-to-air missile",
+   "text": "Pakistan tested the Fa'az, which it calls its first indigenous beyond-visual-range air-to-air missile, launched from a JF-17. Range and seeker details were not disclosed.",
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms"
+    }
+   ],
+   "draft": true
+  }
+ ]
+}

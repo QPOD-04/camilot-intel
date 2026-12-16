@@ -1,0 +1,183 @@
+{
+ "slug": "hasina-return-standoff",
+ "title": "Hasina return standoff",
+ "theater": "bangladesh",
+ "status": "active",
+ "draft": true,
+ "summary": [
+  "Sheikh Hasina, sentenced to death in absentia and refused a passport by Dhaka, says she will return from India some day between 16 and 31 December, without naming a date or route.",
+  "Dhaka says she can come back only through extradition and arrest; Border Guard Bangladesh has sandbagged the Benapole crossing and stepped up patrols, and police say more than 11,000 Awami League activists were arrested in November.",
+  "Relations with India are at a low point: New Delhi says it is not involved in her plans, the two sides traded claims over alleged drones on 7-8 December, and the Ganges water treaty lapsed on 12 December with no successor."
+ ],
+ "chain": [
+  {
+   "event": "Hasina keeps promising a return by 31 December while Dhaka refuses her a passport and treats her as a fugitive.",
+   "moves": "Awami League supporters stay mobilised, and the BNP government answers with mass arrests and border lockdowns.",
+   "means": "Risk of street violence and arrests in Gopalganj and border districts stays high through the end of the month, whether or not she comes."
+  },
+  {
+   "event": "Border Guard Bangladesh reinforces the western frontier, with sandbag walls at Benapole and extra platoons in border districts.",
+   "moves": "Busy land crossings with India face tighter checks, and friction with India's BSF has more room to flare.",
+   "means": "Slower movement of people and goods at Benapole-Petrapole and a higher chance of border shooting or push-in incidents."
+  },
+  {
+   "event": "The 1996 Ganges water treaty expired on 12 December without renewal; India says talks belong in the Joint Rivers Commission.",
+   "moves": "No agreed dry-season sharing formula at Farakka going into the lean months; Teesta stays stalled.",
+   "means": "Farmers and coastal areas in southwest Bangladesh face less certainty on water from January to April, and water becomes another lever in a tense relationship."
+  }
+ ],
+ "lenses": {
+  "markets": "Political unrest and mass arrests add risk to a Bangladesh economy already hit by garment wage protests; no specific market move was confirmed in sources.",
+  "business": "Benapole-Petrapole, the busiest India-Bangladesh land port, is under heavy security; expect slower checks for cross-border cargo until the 31 December window passes.",
+  "travel": "Expect tight security at land crossings and in Dhaka and Gopalganj; avoid political gatherings and allow extra time at the Benapole border.",
+  "everyday": "In Bangladesh, arrests and arson linked to the Awami League mobilisation touch daily life in some districts; the lapsed Ganges treaty worries farmers before the dry season."
+ },
+ "forecasts": [
+  "007"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "headline": "Victory Day passes; border patrols stepped up, no Hasina",
+   "text": "On Victory Day, the date Hasina first named, Bangladesh stepped up border patrols and sandbagged the Benapole crossing; police said over 11,000 Awami League activists were arrested in November. Dhaka refuses her a passport and says she can return only via extradition.",
+   "sources": [
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2051629"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/bangladesh-marks-victory-day-amid-turmoil-over-sheikh-hasinas-anticipated-return-12471784"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/ousted-pm-hasinas-planned-return-deepens-bangladesh-political-divide-2026-12-15/"
+    },
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/india-news/bangladesh-locks-down-its-western-frontier-as-hasina-s-return-threat-looms-1797353560987"
+    }
+   ],
+   "lenses": {
+    "travel": "Heavy security and barricades at Benapole; expect delays at the crossing.",
+    "business": "Cargo at the Benapole-Petrapole land port may move slower under the security alert."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Ganges water treaty expires with no successor",
+   "text": "The 30-year Ganges Water Sharing Treaty expired without renewal or an interim deal, removing the agreed formula for sharing flows at Farakka in the dry season. India says water talks should go through the Joint Rivers Commission.",
+   "sources": [
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/explainer/ganges-treaty-expires-what-happens-now-1631191"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm62p1xjx365o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+    }
+   ],
+   "lenses": {
+    "everyday": "Farmers in southwest Bangladesh face less certainty on dry-season river water from January to April."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "India calls Dhaka's drone claim migratory birds",
+   "text": "After Bangladesh's military said on 7 December that nine Indian drones entered its airspace, Dhaka summoned India's acting high commissioner. India's foreign ministry said no Indian military drone flew there and the radar contacts matched migratory birds.",
+   "sources": [
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/india-news/indias-migratory-birds-reply-to-bangladeshs-drone-incursions-charge-12435143"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Awami League leaders scout crossings; Delhi says unaware",
+   "text": "Banned Awami League leaders in India visited the Fulbari-Banglabandha and Changrabandha crossings in West Bengal. India's foreign secretary reportedly told MPs New Delhi was unaware of Hasina's plans and is handling Dhaka's extradition request separately.",
+   "sources": [
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/bangladesh/banned-awami-league-leaders-maya-nanak-among-others-visit-fulbari-banglabandha-border"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/bangladesh/news/india-unaware-hasinas-return-plans-4356191"
+    },
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "Joint Boundary Conference ends with border pillar plan",
+   "text": "The sixth Joint Boundary Conference in New Delhi agreed schedules for inspecting, repairing and building border pillars for 2026-27 and 2027-28. Bangladesh raised a barbed-wire fence it says encroaches on its land; remaining issues go to diplomatic channels.",
+   "sources": [
+    {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/world/asia/india-bangladesh-conclude-6th-joint-boundary-conference-finalise-2026-28-border-pillar-action-plan20261205082540/"
+    },
+    {
+     "name": "BSS",
+     "url": "https://www.bssnews.net/news/452489"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Hasina defers 16 December return, sets 31 December",
+   "text": "Hasina's aide said no Biman flight was available on 16 December and that she would travel any day up to 31 December without disclosing the date or route in advance. She has said she may cross by land if needed.",
+   "sources": [
+    {
+     "name": "bdnews24",
+     "url": "https://bdnews24.com/bangladesh/r5wys6q6pg"
+    },
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-24",
+   "headline": "Hasina announces return; Dhaka says extradition only",
+   "text": "Hasina's spokesperson told Reuters she planned to return on 16 December on the state carrier. The government said she could return only through extradition and would make no travel arrangements.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-19",
+   "headline": "Paramilitary deployed nationwide amid Awami League unrest",
+   "text": "Bangladesh deployed paramilitary units across the country after arson, crude bomb blasts and clashes blamed on Awami League supporters, including a fatal petrol bomb in Hasina's hometown and attacks on 37 Grameen Bank branches.",
+   "sources": [
+    {
+     "name": "Dawn (agencies)",
+     "url": "https://www.dawn.com/news/2045579/paramilitary-units-deployed-in-bangladesh-amid-hasina-unrest"
+    }
+   ],
+   "draft": true
+  }
+ ]
+}

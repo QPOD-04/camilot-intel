@@ -1,0 +1,158 @@
+{
+ "slug": "chin-state-border-offensive",
+ "title": "Chin State border offensive",
+ "theater": "myanmar",
+ "status": "active",
+ "draft": true,
+ "summary": [
+  "Myanmar's military holds Falam, Tonzang and Thantlang in northern Chin State and retook Kanpetlet in the south on 14-15 December after a seven-month push.",
+  "Rihkhawdar, the border town opposite Mizoram's Zokhawthar, is still outside junta control, with no reported assault on it since troop moves toward it in September.",
+  "The regime is pairing heavy air strikes with a federalism offer to Chin groups sent through Mizoram's chief minister, which New Delhi has not cleared."
+ ],
+ "chain": [
+  {
+   "event": "The junta took Kanpetlet on 14-15 December and is rebuilding courts, roads and telecoms in Falam and Tonzang.",
+   "moves": "Frees troops to press Mindat and Kyindwe and the route to Arakan Army-held Paletwa, while Rihkhawdar stays the open question in the north.",
+   "means": "India's Kaladan road via Paletwa and the Zokhawthar crossing remain exposed to fighting, and any push north would send civilians toward Mizoram."
+  },
+  {
+   "event": "The regime asked Mizoram CM Lalduhoma to broker talks, offering Chin groups federalism if they drop secession.",
+   "moves": "Tests the new Chin unity effort in Aizawl and New Delhi's grip on Myanmar policy; the MEA said on 4 December that foreign policy is the Union's job.",
+   "means": "Mizoram becomes a quiet channel between the junta and the Chin; real talks would decide whether roughly 29,000 to 30,000 refugees there can go home."
+  },
+  {
+   "event": "Fighting in northern Shan has stayed quiet under Chinese pressure, and the regime refused KIO talks on Chinese soil.",
+   "moves": "The junta has shifted troops, drones and aircraft west to Chin, Rakhine, Magway and Sagaing.",
+   "means": "More air strikes close to India's border and steady pressure on Mizoram and Manipur from displacement and cross-border smuggling."
+  }
+ ],
+ "lenses": {
+  "markets": "No direct market effect. Myanmar risk shows up in Northeast border trade and in delays to India's Kaladan connectivity project.",
+  "shipping": "The Kaladan route via Sittwe port and Paletwa stays unusable while Sittwe is contested; the Paletwa to Zorinpui road was 25% built in October.",
+  "business": "Border trade through Rihkhawdar, Myanmar's Border Trade Camp No. 2, depends on the town staying out of the fighting; northern Chin roads are reopening under junta control.",
+  "travel": "Avoid crossing into Chin State at Zokhawthar. India has reportedly added security posts along the Tiau River opposite Rihkhawdar.",
+  "everyday": "Mizoram shelters about 29,000 to 30,000 people from Myanmar. A fight for Rihkhawdar would bring a new wave into Champhai district."
+ },
+ "forecasts": [
+  "008"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "headline": "Junta retakes Kanpetlet in southern Chin State",
+   "text": "Regime troops entered Kanpetlet after Chin forces withdrew in the face of up to 2,000 reinforcements and air strikes, ending a seven-month offensive. Mindat and Kyindwe remain in resistance hands.",
+   "sources": [
+    {
+     "name": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/myanmar-junta-takes-key-resistance-held-town-in-southern-chin-state/"
+    },
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html"
+    }
+   ],
+   "lenses": {
+    "everyday": "Civilians around Kanpetlet were displaced again; the junta can now turn more force on Mindat."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "China and Russia shield regime at UN Security Council",
+   "text": "At a Security Council session after the ICJ genocide ruling, China and Russia opposed sanctions and praised the 2025-26 elections, while the UK, France and Denmark pressed for an end to violence.",
+   "sources": [
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/china-russia-rally-behind-myanmar-regime-at-un-security-council.html"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "MEA says foreign policy belongs to New Delhi",
+   "text": "Asked about the Mizoram chief minister's mediation role, MEA spokesperson Randhir Jaiswal said India backs Myanmar-led peace efforts and that foreign policy is the Union government's jurisdiction.",
+   "sources": [
+    {
+     "name": "Ukhrul Times",
+     "url": "https://ukhrultimes.com/mea-reasserts-centres-authority-amid-mizoram-cm-lalduhomas-myanmar-peace-initiative/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Seven jets firebomb resistance-held Mindat",
+   "text": "Fighter jets dropped incendiary and heavy bombs on Mindat for nearly an hour, destroying about 30 homes, after days of strikes. The Chin People's Army said the ground offensive on Mindat and Kanpetlet had stalled.",
+   "sources": [
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-firebombs-chin-town-after-week-of-aerial-massacres.html"
+    },
+    {
+     "name": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/myanmar-junta-steps-up-chin-state-bombing-while-seeking-indian-mediation/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Regime rejects KIO proposal for talks in China",
+   "text": "The junta turned down a Kachin Independence Organization proposal to hold peace talks in China and insisted on Naypyitaw, a move a source said would likely anger Beijing.",
+   "sources": [
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/politics/regime-rejects-kio-proposal-for-peace-talks-in-china.html"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-27",
+   "headline": "Mizoram CM says junta asked him to mediate",
+   "text": "Lalduhoma said the regime offered the Chin Hills federalism and autonomy if armed groups drop secession, and that he would act only with approval from the MHA, MEA and Cabinet Secretariat.",
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/city/guwahati/mizoram-cm-says-myanmar-govt-sought-his-help-for-peace-negotiations/articleshow/136344328.cms"
+    },
+    {
+     "name": "IntelliNews via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/india-being-dragged-myanmar-juntas-033622442.html"
+    }
+   ],
+   "lenses": {
+    "everyday": "If talks happen, Lalduhoma says Chin refugees in Mizoram could return home."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-11-19",
+   "headline": "ICJ rules Myanmar committed genocide against Rohingya",
+   "text": "The International Court of Justice found Myanmar responsible for genocide in northern Rakhine in 2017, the first time it has found a state responsible for genocide.",
+   "sources": [
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/icj-rules-myanmar-committed-genocide-against-rohingya.html"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-14",
+   "headline": "Air strike on Paletwa kills 12 civilians",
+   "text": "Four fighter jets bombed Paletwa Township in Chin State, killing 12 civilians and injuring 21, part of a four-day wave of strikes on Arakan Army-held areas.",
+   "sources": [
+    {
+     "name": "DVB",
+     "url": "https://english.dvb.no/airstrikes-kill-14-civilians-and-injure-28-across-chin-and-rakhine-states-in-4-days/"
+    }
+   ],
+   "lenses": {
+    "shipping": "Paletwa is the Kaladan corridor's river and road link to Mizoram."
+   },
+   "draft": true
+  }
+ ]
+}

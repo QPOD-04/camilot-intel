@@ -1,0 +1,167 @@
+{
+ "slug": "hormuz-shipping-war",
+ "title": "Hormuz shipping war",
+ "theater": "gulf-iran",
+ "status": "active",
+ "draft": true,
+ "summary": [
+  "Ships are still being hit in and near the Strait of Hormuz: UKMTO confirmed four attacks on 14 December alone, including a Qatari LNG carrier, while Iran claims many more that the US disputes.",
+  "The US blockade has pushed Iran's seaborne oil exports to near zero, and Iran answers with ship attacks, a new transit ban from 1 January and strikes on US-linked bases in Kuwait and Bahrain.",
+  "Oil markets are shrugging it off for now: Brent settled at $83.17 on 15 December, its lowest since early August, as traders expect a large supply surplus in 2027."
+ ],
+ "chain": [
+  {
+   "event": "The US blockade has cut Iran's seaborne oil exports to effectively zero.",
+   "moves": "Iran raises the cost for everyone else by attacking ships, tightening its permit and blacklist rules in Hormuz, and hitting US-linked bases in Gulf states.",
+   "means": "Shipping through the Gulf stays slow, risky and expensive, with Indian crews and Indian-flagged tankers among those hit."
+  },
+  {
+   "event": "Tankers avoid the strait and load at Fujairah or by ship-to-ship transfer in the Gulf of Oman.",
+   "moves": "Attacks have followed them there, including the Indian tanker Desh Viraat at Fujairah on 5 December.",
+   "means": "India's main workaround for Gulf crude is no longer safe, so naval escorts and insurance costs matter more for fuel supply."
+  },
+  {
+   "event": "Iran-aligned Houthis are fighting Saudi Arabia and hitting its oil sites, towers and power plants.",
+   "moves": "Saudi energy and transport sites on both coasts stay at risk, including the Red Sea route that bypasses Hormuz.",
+   "means": "A second front threatens the bypass routes Asia relies on, which keeps a risk premium under oil even as prices fall."
+  },
+  {
+   "event": "Despite the attacks, Brent is near four-month lows on expected 2027 oversupply.",
+   "moves": "Unless a big new disruption hits, the market is pricing ample supply rather than war risk.",
+   "means": "Some relief for India's import bill and fuel prices for now, but prices can jump fast on a major strike."
+  }
+ ],
+ "lenses": {
+  "markets": "Brent around $83 to $84, lowest since August. The war premium has faded; a major strike on Gulf energy sites could bring it back quickly.",
+  "shipping": "Hormuz and the Gulf of Oman remain high risk. UKMTO says many attacked ships do not report, so true numbers are likely higher.",
+  "business": "Iran's ban on ships that have called at Israeli ports starts 1 January 2027 and could affect charters and fleet planning for two years.",
+  "travel": "US security alerts cover Kuwait, Bahrain and Saudi Arabia. Riyadh has faced repeated Houthi missile and drone attacks.",
+  "everyday": "Indian seafarers keep getting caught in attacks. At home, lower crude prices ease pressure on fuel costs for now."
+ },
+ "forecasts": [
+  "005",
+  "006"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "headline": "Brent falls to lowest close since August",
+   "text": "Brent settled at $83.17 a barrel, its lowest since 6 August, as demand worries and a forecast 2027 surplus outweighed Gulf shipping risks. A drone also hit a tanker loading near Iraq's Basra port.",
+   "sources": [
+    {
+     "name": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/world/40074689"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+    }
+   ],
+   "lenses": {
+    "markets": "War risk premium has largely gone; the market is focused on oversupply.",
+    "everyday": "Lower crude eases India's import bill for now."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Four ships hit in Hormuz, including Qatari LNG carrier",
+   "text": "UKMTO confirmed four attacks on ships in the strait on Monday, including an LNG carrier that Qatar's Nakilat named as Al Kharsaah. A tanker hit off Limah, Oman was abandoned by its crew after a fire.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    },
+    {
+     "name": "Seatrade Maritime",
+     "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+    }
+   ],
+   "lenses": {
+    "shipping": "LNG carriers are now being hit, not only crude tankers."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Iran strikes US-used airbase in Kuwait again",
+   "text": "The IRGC said it hit Ali Al Salem airbase with missiles and drones after a failed US strike on Hengam Island. Kuwait condemned the attack.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    }
+   ],
+   "lenses": {
+    "travel": "Gulf states hosting US forces remain targets."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "US says blockade has cut Iran's oil exports off",
+   "text": "CENTCOM said the blockade has denied Iran more than $35bn in oil revenue since mid-July and redirected 170 ships. The IMF puts Iran's seaborne exports at effectively zero by December.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Iran bans ships that visit Israeli ports from Hormuz",
+   "text": "Iran's Persian Gulf Strait Authority said ships of any flag that call at Israeli ports will be barred from the strait for 24 months from 1 January 2027. It has not said how it will enforce this.",
+   "sources": [
+    {
+     "name": "Marine Insight",
+     "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
+    }
+   ],
+   "lenses": {
+    "business": "Port history now matters for Hormuz access; check charters and fleet routing."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "US urges more Hormuz traffic without extra protection",
+   "text": "US officials pressed shipping firms and traders to send more ships through Hormuz but offered no additional military support, Reuters reported. Brent settled at $90.18.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Houthis hit Riyadh tower and Saudi island power plant",
+   "text": "Yemen's Iran-backed Houthis struck Al Faisaliah Tower in Riyadh with a drone and hit a power plant on Farasan Island. The Houthis have also hit Saudi oil sites and airports in recent weeks.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Indian tanker Desh Viraat hit off Fujairah",
+   "text": "The Indian-flagged VLCC Desh Viraat, with 33 Indian crew, was struck by an unknown projectile at Fujairah anchorage; all crew were safe. It was the third attack in five days on ships with Indian crew.",
+   "sources": [
+    {
+     "name": "Marine Insight",
+     "url": "https://www.marineinsight.com/indian-tanker-desh-viraat-hit-projectile-fujairah-uae/"
+    }
+   ],
+   "lenses": {
+    "shipping": "Fujairah, India's alternative loading hub, is now inside the danger zone."
+   },
+   "draft": true
+  }
+ ]
+}

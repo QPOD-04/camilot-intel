@@ -1,0 +1,164 @@
+{
+ "slug": "colombo-china-india-balance",
+ "title": "Colombo's China-India balance",
+ "theater": "indian-ocean",
+ "status": "active",
+ "draft": true,
+ "summary": [
+  "Sri Lanka has walked away from Sinopec's $3.7 billion Hambantota refinery on its original terms, and Sinopec is now pitching a smaller fuel trading hub instead.",
+  "On 15 December Colombo held its first maritime cooperation dialogue with China, while its rules for foreign research ships, sent for legal review in April, are still not public and no Chinese research ship has docked since 2023.",
+  "India is tightening regional security ties through the Colombo Security Conclave, while 20 Indian warships guard Indian-bound shipping in the western Arabian Sea as the Gulf war hits tankers near Hormuz."
+ ],
+ "chain": [
+  {
+   "event": "Sri Lanka refused Sinopec's demand to sell 40% of refinery output at home, and a cabinet-appointed committee advised ending the Hambantota deal.",
+   "moves": "Sinopec has offered a fuel trading hub instead, while Colombo weighs a Sapugaskanda refinery upgrade or a joint venture with Lanka IOC.",
+   "means": "China's biggest planned investment in Sri Lanka shrinks, and an Indian state firm could gain a larger role in the island's fuel system."
+  },
+  {
+   "event": "Sri Lanka and China opened a formal maritime dialogue covering blue economy, maritime safety and marine protection.",
+   "moves": "It adds pressure on Colombo to finish its research-vessel rules, which could give Chinese survey ships a legal route back into Sri Lankan ports.",
+   "means": "The first Chinese request under any new rules will test how far Colombo will go against India's stated security concerns."
+  },
+  {
+   "event": "Colombo Security Conclave NSAs met in Male on 25 November and adopted a 2026-2027 roadmap.",
+   "moves": "More joint training and information sharing on maritime security, terrorism, trafficking, cyber and disaster relief among India, Sri Lanka, Maldives, Bangladesh and Mauritius.",
+   "means": "India keeps an India-led security club in place even as the Maldives courts Chinese investors and builds ties with Bangladesh and Pakistan."
+  },
+  {
+   "event": "The Gulf war is hitting tankers near Hormuz, including one with 19 Indian crew on 11 December.",
+   "moves": "The Indian Navy holds 20 warships in the western Arabian Sea under Operation Urja Suraksha to escort Indian-bound oil and gas.",
+   "means": "A large share of India's navy is tied up to the west, and fuel supply for India and Sri Lanka stays exposed to Gulf disruption."
+  }
+ ],
+ "lenses": {
+  "markets": "Sri Lanka's largest promised foreign investment, the $3.7 billion Sinopec refinery, has stalled; any replacement deal is months away.",
+  "shipping": "Indian Navy escorts Indian-bound tankers out of Hormuz with 20 warships deployed; projectile attacks on tankers continued into mid-December.",
+  "business": "Maldives and India have finished negotiating an investment treaty, now in legal vetting; a Maldives-India FTA is still under negotiation.",
+  "travel": "Cyclone Kaani made a rare landfall in the Maldives on 11 December with no significant damage reported, per AP.",
+  "everyday": "Sri Lanka kept control of its home fuel market rather than hand 40% of it to one foreign refiner."
+ },
+ "forecasts": [
+  "009"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "headline": "Sri Lanka and China hold first maritime dialogue",
+   "text": "Acting Foreign Minister Arun Hemachandra met a Chinese foreign ministry delegation in Colombo at the inaugural Sri Lanka-China Dialogue on Maritime Cooperation. Talks covered blue economy, maritime safety and marine environment; Sri Lanka stressed UNCLOS and a peaceful Indian Ocean.",
+   "sources": [
+    {
+     "name": "The Morning",
+     "url": "https://www.themorning.lk/articles/gbuu4wwcX1iNn7LJJgl4"
+    },
+    {
+     "name": "Hiru News",
+     "url": "https://hirunews.lk/goldfmnews/507429/sri-lanka-and-china-discuss-strengthening-maritime-cooperation"
+    },
+    {
+     "name": "News.lk",
+     "url": "https://www.news.lk/current-affairs/sri-lanka-and-china-discuss-strengthening-maritime-cooperation"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Muizzu ends Bangladesh visit with 11 MoUs",
+   "text": "Maldives President Mohamed Muizzu's 13 to 15 December state visit to Dhaka produced 11 MoUs, including maritime connectivity and defence, and talk of reviving SAARC. It follows his October Pakistan visit with 20 MoUs.",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/presidents-of-maldives-bangladesh-discuss-revitalising-saarc/article71821394.ece"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Tanker with 19 Indian crew hit near Hormuz",
+   "text": "UKMTO reported the Marshall Islands-flagged tanker Captain Leon was struck by a projectile about 15 nm northeast of Khasab. India said all 19 Indian crew were safe.",
+   "sources": [
+    {
+     "name": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
+    },
+    {
+     "name": "Safety4Sea",
+     "url": "https://safety4sea.com/tanker-carrying-19-indian-seafarers-attacked-in-strait-of-hormuz/"
+    }
+   ],
+   "lenses": {
+    "shipping": "Attacks on outbound tankers continue despite Indian naval escorts near the Gulf of Oman."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Sinopec pitches Hambantota fuel trading hub instead",
+   "text": "Energy Minister Anura Karunathilaka said Sinopec proposed a fuel trading hub in place of the $3.7 billion refinery. Investment size is not agreed and the cabinet has not announced a formal decision.",
+   "sources": [
+    {
+     "name": "Jaffna Monitor",
+     "url": "https://www.jaffnamonitor.com/chinese-state-owned-sinopec-proposes-fuel-trading-hub-instead-of-hambantota-refinery/"
+    }
+   ],
+   "lenses": {
+    "markets": "The headline refinery investment is effectively off; a smaller, undefined hub is on the table."
+   },
+   "draft": true
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Navy chief: 20 warships in western Arabian Sea",
+   "text": "Admiral Krishna Swaminathan said 20 ships are deployed under Operation Urja Suraksha and 33 vessels have been helped through Hormuz since the conflict began. A warship also helped free the pirated fishing vessel Azini on 2 November.",
+   "sources": [
+    {
+     "name": "New Indian Express (ANI)",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/02/navy-deploys-20-warships-in-western-arabian-sea-amid-west-asia-conflict-to-protect-indian-vessels"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-29",
+   "headline": "Maldives and India conclude investment treaty talks",
+   "text": "The Maldives trade ministry said negotiations on a bilateral investment treaty with India are complete and the text is in legal vetting before signing. FTA talks continue.",
+   "sources": [
+    {
+     "name": "Mendhuru",
+     "url": "https://mendhuru.tv/en/article/22241"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-25",
+   "headline": "Colombo Security Conclave adopts 2026-2027 roadmap in Male",
+   "text": "NSAs and delegations from India, Maldives, Sri Lanka and Bangladesh met in Male, with Mauritius joining virtually and Australia and Malaysia as guests. They signed agreed minutes and a roadmap across five pillars.",
+   "sources": [
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/world/colombo-security-conclave-adopts-2026-2027-cooperation-roadmap-at-8th-nsa-level-meet-in-maldives/"
+    }
+   ],
+   "draft": true
+  },
+  {
+   "date": "2026-11-22",
+   "headline": "Sri Lanka moves to end Sinopec refinery deal",
+   "text": "A cabinet-appointed committee recommended terminating the Sinopec award after the company sought 40% of the local fuel market. No letter of intent had been signed, so no penalty applies, per the Sunday Times.",
+   "sources": [
+    {
+     "name": "The Morning",
+     "url": "https://www.themorning.lk/articles/zOIrBXH9x40kLsCvuO8g"
+    },
+    {
+     "name": "Sunday Times (LK)",
+     "url": "https://www.sundaytimes.lk/261122/business-times/sinopec-retreat-affects-refinery-future-plans-664357.html"
+    }
+   ],
+   "draft": true
+  }
+ ]
+}
