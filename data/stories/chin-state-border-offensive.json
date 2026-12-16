@@ -33,9 +33,25 @@
   "everyday": "Mizoram shelters about 29,000 to 30,000 people from Myanmar. A fight for Rihkhawdar would bring a new wave into Champhai district."
  },
  "forecasts": [
-  "008"
+  "008",
+  "013"
  ],
  "timeline": [
+  {
+   "date": "2026-12-15",
+   "headline": "Over 1,000 junta troops head for Mindat and Kyindwe",
+   "text": "Burma News International reported more than 1,000 reinforcements led by Light Infantry Division 33 moving from Saw Township in Magway in two columns toward Mindat and Kyindwe, held by the Chin People's Army. No clashes were reported yet.",
+   "sources": [
+    {
+     "name": "Burma News International",
+     "url": "https://www.bnionline.net/en/news/myanmar-junta-sends-over-1000-reinforcements-southern-chin-state"
+    }
+   ],
+   "lenses": {
+    "shipping": "A push past Mindat brings the fighting closer to Paletwa, the Kaladan route's river and road link."
+   },
+   "draft": true
+  },
   {
    "date": "2026-12-14",
    "headline": "Junta retakes Kanpetlet in southern Chin State",
@@ -53,6 +69,21 @@
    "lenses": {
     "everyday": "Civilians around Kanpetlet were displaced again; the junta can now turn more force on Mindat."
    }
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "India approves Myanmar shipping pact for the Kaladan route",
+   "text": "India's cabinet approved a five-year coastal shipping agreement with Myanmar covering the sea leg of the Kaladan project. The last 109 km road from Paletwa to Zorinpui in Mizoram runs through Arakan Army territory and was about 25% built in October.",
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/city/guwahati/all-eyes-on-arakan-army-controlled-100-km-home-stretch-for-kaladan-project/articleshow/136635574.cms"
+    }
+   ],
+   "lenses": {
+    "business": "The legal sea route is ready, but cargo to the Northeast still depends on the unfinished road through Arakan Army-held Chin State."
+   },
+   "draft": true
   },
   {
    "date": "2026-12-07",

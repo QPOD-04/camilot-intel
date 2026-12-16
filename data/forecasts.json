@@ -168,5 +168,123 @@
   "criteria": "The vessel docks at any Sri Lankan port, shown by ship-tracking data or official statements.",
   "status": "open",
   "story": "colombo-china-india-balance"
+ },
+ {
+  "id": "010",
+  "theater": "gulf-iran",
+  "forecast": "Iranian forces fire on a US Navy ship",
+  "p": 40,
+  "opened": "2026-12-16",
+  "resolves": "2027-03-31",
+  "criteria": "The US military says Iranian forces fired a missile, drone or gun at a US Navy vessel, whether or not it hit, between 17 December 2026 and 31 March 2027. Attacks on bases or merchant ships do not count.",
+  "status": "open",
+  "story": "hormuz-shipping-war",
+  "why": "Iran has now ordered its forces to challenge the blockade and has fired on US forces in the strait before, but it has mostly hit merchant ships and bases, which cost it less.",
+  "sources": [
+   {
+    "name": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-vows-break-us-naval-blockade-least-4-ships-attacked-hormuz"
+   }
+  ],
+  "draft": true
+ },
+ {
+  "id": "011",
+  "theater": "gulf-iran",
+  "forecast": "Another Indian-flagged ship is hit near Hormuz",
+  "p": 35,
+  "opened": "2026-12-16",
+  "resolves": "2027-01-31",
+  "criteria": "A ship flying India's flag is struck by a missile, drone, mine or projectile in the Gulf, the Strait of Hormuz or the Gulf of Oman between 17 December 2026 and 31 January 2027, confirmed by India's DG Shipping, UKMTO or two of Reuters, AP and AFP.",
+  "status": "open",
+  "story": "hormuz-shipping-war",
+  "why": "Attacks on ships near Hormuz are almost daily and one Indian-flagged tanker was hit on 5 December, but Indian Navy escorts and very low traffic cut the chances for any single flag.",
+  "sources": [
+   {
+    "name": "Marine Insight",
+    "url": "https://www.marineinsight.com/indian-tanker-desh-viraat-hit-projectile-fujairah-uae/"
+   }
+  ],
+  "draft": true
+ },
+ {
+  "id": "012",
+  "theater": "bangladesh",
+  "forecast": "India and Bangladesh sign a new Ganges water-sharing deal",
+  "p": 10,
+  "opened": "2026-12-16",
+  "resolves": "2027-06-30",
+  "criteria": "Both governments sign a new Ganges or Farakka water-sharing agreement, or formally extend the 1996 treaty, by 30 June 2027. Talks or a joint statement alone do not count.",
+  "status": "open",
+  "story": "hasina-return-standoff",
+  "why": "The treaty lapsed on 12 December with relations at a low point and no talks scheduled, and water deals between the two have historically taken years.",
+  "sources": [
+   {
+    "name": "Economic Times (PTI)",
+    "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-air-force-says-it-shot-down-unidentified-flying-object-at-22000-feet-amid-india-drone-dispute/articleshow/136684070.cms"
+   }
+  ],
+  "draft": true
+ },
+ {
+  "id": "013",
+  "theater": "myanmar",
+  "forecast": "Myanmar's military retakes Mindat town in southern Chin State",
+  "p": 30,
+  "opened": "2026-12-16",
+  "resolves": "2027-03-31",
+  "criteria": "The junta or its allies hold Mindat town by 31 March 2027, confirmed by resistance forces or at least two independent outlets.",
+  "status": "open",
+  "story": "chin-state-border-offensive",
+  "why": "The junta just took Kanpetlet and is sending over 1,000 troops toward Mindat, but Kanpetlet took seven months and Mindat is a larger, well-defended resistance base.",
+  "sources": [
+   {
+    "name": "Burma News International",
+    "url": "https://www.bnionline.net/en/news/myanmar-junta-sends-over-1000-reinforcements-southern-chin-state"
+   },
+   {
+    "name": "The Irrawaddy",
+    "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html"
+   }
+  ],
+  "draft": true
+ },
+ {
+  "id": "014",
+  "theater": "india-china",
+  "forecast": "Indian and Chinese troops clash on the LAC with injuries or deaths",
+  "p": 7,
+  "opened": "2026-12-16",
+  "resolves": "2027-06-30",
+  "criteria": "A physical clash between Indian and Chinese forces that injures or kills at least one soldier, confirmed by either government or at least two of Reuters, AP and AFP, between 17 December 2026 and 30 June 2027.",
+  "status": "open",
+  "story": "india-china-border-thaw",
+  "why": "Face-off points have been cut and snow limits patrols until spring, but the Arunachal dispute is unchanged and grazing and patrol frictions continue.",
+  "sources": [
+   {
+    "name": "Moneycontrol",
+    "url": "https://www.moneycontrol.com/world/india-and-china-scale-down-border-face-off-points-after-10-day-military-talks-what-has-changed-along-lac-article-14087884.html"
+   }
+  ],
+  "draft": true
+ },
+ {
+  "id": "015",
+  "theater": "indian-ocean",
+  "forecast": "Sri Lanka makes its rules for foreign research ships public",
+  "p": 30,
+  "opened": "2026-12-16",
+  "resolves": "2027-06-30",
+  "criteria": "The Sri Lankan government publishes or formally announces its standard operating procedure for foreign research vessels by 30 June 2027.",
+  "status": "open",
+  "story": "colombo-china-india-balance",
+  "why": "The rules have been in legal review since April and the new maritime dialogue with China adds pressure, but Colombo has gained from leaving the question open.",
+  "sources": [
+   {
+    "name": "The Morning",
+    "url": "https://www.themorning.lk/articles/gqaDPOqjADCryeRSpP33"
+   }
+  ],
+  "draft": true
  }
 ]

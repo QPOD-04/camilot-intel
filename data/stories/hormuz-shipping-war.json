@@ -39,7 +39,9 @@
  },
  "forecasts": [
   "005",
-  "006"
+  "006",
+  "010",
+  "011"
  ],
  "timeline": [
   {
@@ -92,6 +94,25 @@
    "lenses": {
     "travel": "Gulf states hosting US forces remain targets."
    }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Iran orders forces to challenge the US blockade",
+   "text": "Senior Iranian security official Mohsen Rezaei said the armed forces had been ordered to break the US naval blockade and could strike US warships that approach Iranian vessels. Iran gave no operational details, and the US has not changed its blockade.",
+   "sources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-vows-break-us-naval-blockade-least-4-ships-attacked-hormuz"
+    },
+    {
+     "name": "Middle East Online",
+     "url": "https://middle-east-online.com/en/iran-orders-military-challenge-us-naval-blockade"
+    }
+   ],
+   "lenses": {
+    "shipping": "The risk now includes a direct clash between Iranian and US naval forces, not only attacks on merchant ships."
+   },
+   "draft": true
   },
   {
    "date": "2026-12-13",

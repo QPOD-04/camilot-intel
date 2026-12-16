@@ -38,7 +38,8 @@
   "everyday": "Sri Lanka kept control of its home fuel market rather than hand 40% of it to one foreign refiner."
  },
  "forecasts": [
-  "009"
+  "009",
+  "015"
  ],
  "timeline": [
   {
@@ -72,6 +73,18 @@
    ]
   },
   {
+   "date": "2026-12-14",
+   "headline": "Chinese state media hits back at Indian Navy chief",
+   "text": "China's Global Times said India is not the master of the Indian Ocean, responding to Admiral Krishna Swaminathan's remark that ports helping China in a conflict would not be very difficult to target.",
+   "sources": [
+    {
+     "name": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376166.shtml"
+    }
+   ],
+   "draft": true
+  },
+  {
    "date": "2026-12-11",
    "headline": "Tanker with 19 Indian crew hit near Hormuz",
    "text": "UKMTO reported the Marshall Islands-flagged tanker Captain Leon was struck by a projectile about 15 nm northeast of Khasab. India said all 19 Indian crew were safe.",
@@ -88,6 +101,21 @@
    "lenses": {
     "shipping": "Attacks on outbound tankers continue despite Indian naval escorts near the Gulf of Oman."
    }
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Maldives declares national disaster as Cyclone Kaani hits",
+   "text": "The Maldives declared a state of national disaster as Cyclone Kaani struck south of Male, after it caused floods and landslides in Sri Lanka. About 4,000 people were moved to shelters and water activities for tourists were suspended.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cw8082m5ydx7o"
+    }
+   ],
+   "lenses": {
+    "travel": "Check resort and transfer plans in the Maldives; warnings for rough seas stayed in place after the cyclone."
+   },
+   "draft": true
   },
   {
    "date": "2026-12-06",

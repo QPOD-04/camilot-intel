@@ -32,7 +32,8 @@
   "everyday": "In Bangladesh, arrests and arson linked to the Awami League mobilisation touch daily life in some districts; the lapsed Ganges treaty worries farmers before the dry season."
  },
  "forecasts": [
-  "007"
+  "007",
+  "012"
  ],
  "timeline": [
   {
@@ -63,6 +64,18 @@
    }
   },
   {
+   "date": "2026-12-14",
+   "headline": "PM's aide claims Hasina has taken Indian citizenship",
+   "text": "Rashed Khan, a political assistant to Bangladesh's prime minister, claimed without evidence that Hasina and Obaidul Quader have Indian citizenship and may move to Europe on Indian passports. Awami League leaders say she still plans to return by 31 December.",
+   "sources": [
+    {
+     "name": "NDTV (IANS)",
+     "url": "https://www.ndtv.com/world-news/sheikh-hasina-may-move-to-europe-with-indian-passport-bangladesh-pms-aide-12460407"
+    }
+   ],
+   "draft": true
+  },
+  {
    "date": "2026-12-12",
    "headline": "Ganges water treaty expires with no successor",
    "text": "The 30-year Ganges Water Sharing Treaty expired without renewal or an interim deal, removing the agreed formula for sharing flows at Farakka in the dry season. India says water talks should go through the Joint Rivers Commission.",
@@ -83,6 +96,18 @@
    "lenses": {
     "everyday": "Farmers in southwest Bangladesh face less certainty on dry-season river water from January to April."
    }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Bangladesh Air Force says it shot down an unidentified object",
+   "text": "Bangladesh's military said its air force shot down an unidentified flying object at 22,000 feet inside its airspace, without saying what it was or where it came from. It came five days after Dhaka accused India of sending nine drones over the border, which India denied.",
+   "sources": [
+    {
+     "name": "Economic Times (PTI)",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-air-force-says-it-shot-down-unidentified-flying-object-at-22000-feet-amid-india-drone-dispute/articleshow/136684070.cms"
+    }
+   ],
+   "draft": true
   },
   {
    "date": "2026-12-08",

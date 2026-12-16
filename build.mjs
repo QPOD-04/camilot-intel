@@ -16,6 +16,7 @@ const SHOW = process.env.VERCEL_ENV !== "production";
 const vis = x => SHOW || !x.draft;
 const S = fs.readdirSync("data/stories").filter(f => f.endsWith(".json")).map(f => R("data/stories/" + f)).filter(vis).map(s => ({ ...s, timeline: s.timeline.filter(vis) }));
 for (const t of T) { if (SHOW && t.assessmentDraft) { t.assessment = t.assessmentDraft; t.draft = true } if (SHOW && t.statusDraft) t.status = t.statusDraft }
+C.splice(0, C.length, ...C.filter(vis));
 for (const c of C) { c.updates = (c.updates || []).filter(vis); c.now = c.updates.length ? c.updates[c.updates.length - 1].p : c.p }
 const B = fs.readdirSync("data/briefs").filter(f => f.endsWith(".json")).map(f => R("data/briefs/" + f)).sort((a, b) => b.id.localeCompare(a.id));
 
