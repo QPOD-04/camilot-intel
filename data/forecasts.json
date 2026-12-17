@@ -280,5 +280,52 @@
     "url": "https://www.themorning.lk/articles/gqaDPOqjADCryeRSpP33"
    }
   ]
+ },
+ {
+  "id": "016",
+  "theater": "gulf-iran",
+  "forecast": "The US and Iran agree to reopen the Strait of Hormuz",
+  "p": 20,
+  "opened": "2026-12-17",
+  "resolves": "2027-03-31",
+  "criteria": "Both the US and Iranian governments publicly confirm a ceasefire or agreement that includes Iran reopening the Strait of Hormuz to commercial shipping, between 18 December 2026 and 31 March 2027. One side's claim alone does not count.",
+  "status": "open",
+  "story": "hormuz-shipping-war",
+  "why": "Iran says the strait can reopen within two days if the US meets its seven demands, but Washington says its blockade is working and on 15 December Iran ordered its forces to break it, so the two sides are moving apart for now.",
+  "sources": [
+   {
+    "name": "Garowe Online",
+    "url": "https://www.garoweonline.com/en/news/world/middle-east/iran-says-two-day-hormuz-offer-still-stands-as-the-us-presses-its-blockade"
+   },
+   {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-not-optimistic-regarding-us-negotiations"
+   },
+   {
+    "name": "Fox News",
+    "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes"
+   }
+  ]
+ },
+ {
+  "id": "017",
+  "theater": "myanmar",
+  "forecast": "Myanmar's junta drops at least one seat from its 4 April by-elections",
+  "p": 55,
+  "opened": "2026-12-17",
+  "resolves": "2027-04-04",
+  "criteria": "The Union Election Commission postpones or cancels voting in at least one of the 55 constituencies set for 4 April 2027, or postpones the whole vote. Confirmed by state media or at least two of Reuters, AP, AFP, Myanmar Now and The Irrawaddy.",
+  "status": "open",
+  "why": "Several of the 55 seats are in Sagaing, Chin and Shan, where resistance forces are strong, though the junta picked them from the 121 seats it skipped last time and preparations are going ahead.",
+  "sources": [
+   {
+    "name": "Reuters via Bangkok Post",
+    "url": "https://www.bangkokpost.com/world/3349924/myanmar-plans-april-byelection-including-in-conflict-areas"
+   },
+   {
+    "name": "Asia Times",
+    "url": "https://asiatimes.com/2026/12/why-myanmars-military-comeback-is-weaker-than-it-looks/"
+   }
+  ]
  }
 ]
